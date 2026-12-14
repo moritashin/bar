@@ -1,0 +1,378 @@
+[
+  {
+    "id": "orange-sunset",
+    "name": "落日橘海",
+    "en": "Orange Sunset",
+    "tags": ["果香", "气泡"],
+    "reason": "橙汁配上细气泡，给傍晚添一点明亮的橘色。",
+    "easy": {
+      "tried": false,
+      "minutes": 2,
+      "items": [
+        { "id": "rum", "amount": 30, "unit": "ml" },
+        { "id": "orange-juice", "amount": 90, "unit": "ml" },
+        { "id": "sparkling-water", "amount": 60, "unit": "ml" }
+      ],
+      "tools": ["玻璃杯", "长勺"],
+      "steps": [
+        "杯中加满冰块，倒入朗姆酒。",
+        "加入橙汁，轻轻搅匀。",
+        "沿杯壁倒入气泡水，轻搅一下。"
+      ],
+      "tip": "朗姆酒、橙汁和气泡水约为 1∶3∶2。选无糖原味气泡水，橙汁偏甜时可多加一点。",
+      "sweet": 2,
+      "strength": 1
+    },
+    "pro": {
+      "tried": false,
+      "minutes": 5,
+      "items": [
+        { "id": "rum", "amount": 30, "unit": "ml" },
+        { "id": "fresh-orange", "amount": 80, "unit": "ml" },
+        { "id": "fresh-lime", "amount": 10, "unit": "ml" },
+        { "id": "sparkling-water", "amount": 60, "unit": "ml" }
+      ],
+      "tools": ["玻璃杯", "量酒器", "滤网", "长勺"],
+      "steps": [
+        "把鲜榨橙汁滤去籽和粗果肉。",
+        "杯中加冰，倒入朗姆酒和橙汁。",
+        "先加一半青柠汁，搅匀尝味，再按橙子的甜度补足。",
+        "沿杯壁加入无糖气泡水，轻轻提搅。"
+      ],
+      "tip": "现榨橙汁保留鲜橙香。青柠汁分两次加，橙子偏酸时就留下一半。",
+      "sweet": 1,
+      "strength": 1
+    }
+  },
+  {
+    "id": "peach-oolong",
+    "name": "白桃乌龙",
+    "en": "White Peach Oolong",
+    "tags": ["茶香", "果香", "气泡"],
+    "reason": "想先闻到白桃香，再慢慢喝到乌龙茶的回甘，就选这杯。",
+    "easy": {
+      "tried": false,
+      "minutes": 2,
+      "items": [
+        { "id": "gin", "amount": 30, "unit": "ml" },
+        { "id": "oolong", "amount": 60, "unit": "ml" },
+        { "id": "peach-soda", "amount": 90, "unit": "ml" }
+      ],
+      "tools": ["玻璃杯", "长勺"],
+      "steps": [
+        "杯中加满冰块，倒入金酒。",
+        "加入无糖乌龙茶，轻轻搅匀。",
+        "沿杯壁倒入白桃汽水，轻搅即可。"
+      ],
+      "tip": "金酒、茶和汽水约为 1∶2∶3。换成无糖白桃气泡水会少些甜味，茶的涩感也更明显。",
+      "sweet": 2,
+      "strength": 1
+    },
+    "pro": {
+      "tried": false,
+      "minutes": 5,
+      "items": [
+        { "id": "gin", "amount": 30, "unit": "ml" },
+        { "id": "peach-puree", "amount": 30, "unit": "ml" },
+        { "id": "cold-oolong", "amount": 60, "unit": "ml" },
+        { "id": "fresh-lemon", "amount": 5, "unit": "ml" },
+        { "id": "soda", "amount": 60, "unit": "ml" },
+        { "id": "syrup", "amount": 5, "unit": "ml", "optional": true }
+      ],
+      "tools": ["玻璃杯", "量酒器", "摇壶", "滤网", "长勺"],
+      "steps": [
+        "把金酒、白桃果泥、无糖冷泡乌龙茶和鲜柠檬汁倒入摇壶。",
+        "加冰摇匀，滤入装好新冰的杯中。",
+        "沿杯壁加入带气的无糖苏打水，轻搅。",
+        "先尝一口，桃子偏酸时再加糖浆搅匀。"
+      ],
+      "tip": "用果泥带出桃香，甜度靠糖浆单独调。茶要提前冷泡，带气的苏打水最后加，不进摇壶。",
+      "sweet": 1,
+      "strength": 1
+    }
+  },
+  {
+    "id": "jasmine-tonic",
+    "name": "茉莉金汤力",
+    "en": "Jasmine Gin & Tonic",
+    "tags": ["茶香", "气泡"],
+    "reason": "喜欢汤力水的微苦，也想闻到一点茉莉花香。",
+    "easy": {
+      "tried": false,
+      "minutes": 2,
+      "items": [
+        { "id": "gin", "amount": 30, "unit": "ml" },
+        { "id": "jasmine", "amount": 60, "unit": "ml" },
+        { "id": "tonic", "amount": 90, "unit": "ml" }
+      ],
+      "tools": ["玻璃杯", "长勺"],
+      "steps": [
+        "杯中加满冰块，倒入金酒。",
+        "加入无糖茉莉花茶，轻轻搅匀。",
+        "沿杯壁倒入汤力水，轻搅即可。"
+      ],
+      "tip": "金酒、茶和含糖汤力水约为 1∶2∶3。换无糖汤力水，苦味可能更突出。",
+      "sweet": 2,
+      "strength": 2
+    },
+    "pro": {
+      "tried": false,
+      "minutes": 4,
+      "items": [
+        { "id": "gin", "amount": 30, "unit": "ml" },
+        { "id": "cold-jasmine", "amount": 75, "unit": "ml" },
+        { "id": "tonic", "amount": 75, "unit": "ml" },
+        { "id": "lime-peel", "amount": 1, "unit": "片" }
+      ],
+      "tools": ["玻璃杯", "量酒器", "长勺"],
+      "steps": [
+        "杯中加冰，倒入金酒和提前冷泡的无糖茉莉花茶。",
+        "搅至杯壁变凉，沿杯壁倒入含糖汤力水，轻搅。",
+        "青柠皮绿色一面朝向杯口，轻捏出皮油后取走。"
+      ],
+      "tip": "增加冷泡茶的比例，让花香更清楚。只取薄薄一层绿皮，能补上柑橘香，又不增加酸味。",
+      "sweet": 1,
+      "strength": 2
+    }
+  },
+  {
+    "id": "lime-cola",
+    "name": "青柠可乐",
+    "en": "Lime & Cola",
+    "tags": ["果香", "气泡"],
+    "reason": "一角青柠挤进冰可乐，给熟悉的焦糖甜味添一点酸。",
+    "easy": {
+      "tried": false,
+      "minutes": 2,
+      "items": [
+        { "id": "rum", "amount": 30, "unit": "ml" },
+        { "id": "cola", "amount": 120, "unit": "ml" },
+        { "id": "lime", "amount": 0.25, "unit": "个" }
+      ],
+      "tools": ["玻璃杯", "长勺", "水果刀"],
+      "steps": [
+        "青柠切角，挤汁入杯。",
+        "加满冰块，倒入朗姆酒。",
+        "沿杯壁加入含糖可乐，轻轻搅匀。"
+      ],
+      "tip": "朗姆酒和可乐约为 1∶4。青柠只挤汁，果皮久泡容易发苦。",
+      "sweet": 3,
+      "strength": 2
+    }
+  },
+  {
+    "id": "lychee-jasmine",
+    "name": "荔枝茉莉",
+    "en": "Lychee Jasmine",
+    "tags": ["茶香", "果香"],
+    "reason": "用一口清茶接住荔枝的甜香，适合想歇一歇的傍晚。",
+    "easy": {
+      "tried": false,
+      "minutes": 2,
+      "items": [
+        { "id": "vodka", "amount": 30, "unit": "ml" },
+        { "id": "lychee-juice", "amount": 60, "unit": "ml" },
+        { "id": "jasmine", "amount": 90, "unit": "ml" }
+      ],
+      "tools": ["玻璃杯", "长勺"],
+      "steps": [
+        "杯中加满冰块，倒入伏特加。",
+        "加入荔枝汁，搅匀。",
+        "倒入无糖茉莉花茶，轻搅至杯壁变凉。"
+      ],
+      "tip": "伏特加、荔枝汁和茶约为 1∶2∶3。如果用加糖荔枝汁，可少放些果汁，补等量的茶。",
+      "sweet": 2,
+      "strength": 1
+    },
+    "pro": {
+      "tried": false,
+      "minutes": 6,
+      "items": [
+        { "id": "vodka", "amount": 30, "unit": "ml" },
+        { "id": "lychee", "amount": 60, "unit": "g" },
+        { "id": "cold-jasmine", "amount": 90, "unit": "ml" },
+        { "id": "fresh-lime", "amount": 5, "unit": "ml" }
+      ],
+      "tools": ["玻璃杯", "厨房秤", "量酒器", "摇壶", "长勺", "滤网"],
+      "steps": [
+        "荔枝剥皮去核，称出果肉，放入摇壶用勺背压出汁。",
+        "倒入伏特加、鲜青柠汁和一半无糖冷泡茉莉花茶，加冰摇匀。",
+        "滤入装冰的杯中，补入剩余茶汤，轻搅。"
+      ],
+      "tip": "鲜荔枝压出汁后再滤掉纤维，能留下果香。茶汤分两次加，最后一部分可按荔枝甜度增减。",
+      "sweet": 2,
+      "strength": 1
+    }
+  },
+  {
+    "id": "grapefruit",
+    "name": "西柚微风",
+    "en": "Grapefruit Breeze",
+    "tags": ["果香", "气泡"],
+    "reason": "西柚的酸苦搭配金酒的草木香，适合不爱甜的人。",
+    "easy": {
+      "tried": false,
+      "minutes": 2,
+      "items": [
+        { "id": "gin", "amount": 30, "unit": "ml" },
+        { "id": "grapefruit-juice", "amount": 90, "unit": "ml" },
+        { "id": "sparkling-water", "amount": 60, "unit": "ml" }
+      ],
+      "tools": ["玻璃杯", "长勺"],
+      "steps": [
+        "杯中加满冰块，倒入金酒。",
+        "加入西柚汁，轻轻搅匀。",
+        "沿杯壁倒入无糖气泡水，轻搅一下。"
+      ],
+      "tip": "金酒、西柚汁和气泡水约为 1∶3∶2。用不加糖的纯果汁，怕苦可以多添一点气泡水。",
+      "sweet": 1,
+      "strength": 2
+    }
+  },
+  {
+    "id": "coconut-pineapple",
+    "name": "椰香菠萝",
+    "en": "Coconut Pineapple",
+    "tags": ["果香"],
+    "reason": "椰汁的柔滑加上菠萝的酸甜，给晚餐配一点热带气息。",
+    "easy": {
+      "tried": false,
+      "minutes": 2,
+      "items": [
+        { "id": "rum", "amount": 30, "unit": "ml" },
+        { "id": "coconut", "amount": 60, "unit": "ml" },
+        { "id": "pineapple-juice", "amount": 90, "unit": "ml" }
+      ],
+      "tools": ["玻璃杯", "长勺"],
+      "steps": [
+        "杯中加冰，倒入朗姆酒。",
+        "摇匀整盒椰汁，按用量倒入杯中。",
+        "缓缓倒入菠萝汁，边倒边搅匀。"
+      ],
+      "tip": "朗姆酒、椰汁和菠萝汁约为 1∶2∶3。用不加糖的菠萝汁平衡椰汁的甜味。换椰子水会更清淡。",
+      "sweet": 3,
+      "strength": 1
+    }
+  },
+  {
+    "id": "lemon-tea",
+    "name": "柠檬冰茶",
+    "en": "Lemon Iced Tea",
+    "tags": ["茶香", "果香"],
+    "reason": "往冰红茶里挤一点鲜柠檬，给甜茶添一阵清香。",
+    "easy": {
+      "tried": false,
+      "minutes": 2,
+      "items": [
+        { "id": "vodka", "amount": 30, "unit": "ml" },
+        { "id": "iced-tea", "amount": 150, "unit": "ml" },
+        { "id": "lemon", "amount": 0.25, "unit": "个" }
+      ],
+      "tools": ["玻璃杯", "长勺", "水果刀"],
+      "steps": [
+        "柠檬切角，挤汁入杯，去掉籽。",
+        "加满冰块，倒入伏特加。",
+        "加入含糖冰红茶，搅匀。"
+      ],
+      "tip": "伏特加和冰红茶约为 1∶5。如果买的是柠檬味冰红茶，先挤一半柠檬汁试试酸度。",
+      "sweet": 2,
+      "strength": 1
+    }
+  },
+  {
+    "id": "grape-soda",
+    "name": "葡萄气泡",
+    "en": "Grape Fizz",
+    "tags": ["果香", "气泡"],
+    "reason": "葡萄汁染出一杯紫色，细密的气泡让浓果香轻盈一点。",
+    "easy": {
+      "tried": false,
+      "minutes": 2,
+      "items": [
+        { "id": "vodka", "amount": 30, "unit": "ml" },
+        { "id": "grape-juice", "amount": 60, "unit": "ml" },
+        { "id": "sparkling-water", "amount": 90, "unit": "ml" }
+      ],
+      "tools": ["玻璃杯", "长勺"],
+      "steps": [
+        "杯中加满冰块，倒入伏特加。",
+        "倒入葡萄汁，搅匀。",
+        "沿杯壁加入无糖气泡水，轻搅一下。"
+      ],
+      "tip": "伏特加、葡萄汁和气泡水约为 1∶2∶3。选无添加糖的紫葡萄汁，换白葡萄汁则颜色更浅。",
+      "sweet": 2,
+      "strength": 1
+    }
+  },
+  {
+    "id": "orange-oolong",
+    "name": "橙香乌龙",
+    "en": "Orange Oolong",
+    "tags": ["茶香", "果香", "无酒精"],
+    "reason": "手边有橙汁和一瓶无糖茶，就能调一杯冰果茶。",
+    "easy": {
+      "tried": false,
+      "minutes": 1,
+      "items": [
+        { "id": "orange-juice", "amount": 60, "unit": "ml" },
+        { "id": "oolong", "amount": 120, "unit": "ml" }
+      ],
+      "tools": ["玻璃杯", "长勺"],
+      "steps": [
+        "杯中放入冰块，倒入橙汁。",
+        "加入无糖乌龙茶，轻轻搅匀。"
+      ],
+      "tip": "橙汁和茶约为 1∶2。选不加糖的纯橙汁，喜欢果香更浓时可改成各一半。",
+      "sweet": 1,
+      "strength": 0
+    }
+  },
+  {
+    "id": "lime-jasmine",
+    "name": "青柠茉莉",
+    "en": "Lime Jasmine",
+    "tags": ["茶香", "果香", "气泡", "无酒精"],
+    "reason": "青柠的酸、茉莉的香和一杯冰气泡，适合配辛香的晚餐。",
+    "easy": {
+      "tried": false,
+      "minutes": 2,
+      "items": [
+        { "id": "lime", "amount": 0.25, "unit": "个" },
+        { "id": "jasmine", "amount": 120, "unit": "ml" },
+        { "id": "sparkling-water", "amount": 60, "unit": "ml" }
+      ],
+      "tools": ["玻璃杯", "长勺", "水果刀"],
+      "steps": [
+        "青柠切角，往杯中挤入果汁。",
+        "加入冰块和无糖茉莉花茶，搅匀。",
+        "沿杯壁加入无糖气泡水，轻搅即可。"
+      ],
+      "tip": "茶和气泡水约为 2∶1。喜欢淡一点的酸味，可以先只挤一半青柠汁。",
+      "sweet": 1,
+      "strength": 0
+    }
+  },
+  {
+    "id": "peach-lime",
+    "name": "白桃青柠",
+    "en": "Peach & Lime",
+    "tags": ["果香", "气泡", "无酒精"],
+    "reason": "一角青柠给甜甜的白桃汽水添一点清酸。",
+    "easy": {
+      "tried": false,
+      "minutes": 1,
+      "items": [
+        { "id": "peach-soda", "amount": 180, "unit": "ml" },
+        { "id": "lime", "amount": 0.25, "unit": "个" }
+      ],
+      "tools": ["玻璃杯", "长勺", "水果刀"],
+      "steps": [
+        "青柠切角，挤汁入杯，再放满冰块。",
+        "沿杯壁倒入冰镇的含糖白桃汽水，轻搅即可。"
+      ],
+      "tip": "一小杯汽水配四分之一个青柠。换无糖白桃气泡水会少些甜味，青柠汁从一半开始加。",
+      "sweet": 3,
+      "strength": 0
+    }
+  }
+]
