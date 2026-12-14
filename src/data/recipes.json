@@ -1,378 +1,1067 @@
 [
   {
-    "id": "orange-sunset",
-    "name": "落日橘海",
-    "en": "Orange Sunset",
-    "tags": ["果香", "气泡"],
-    "reason": "橙汁配上细气泡，给傍晚添一点明亮的橘色。",
-    "easy": {
-      "tried": false,
-      "minutes": 2,
-      "items": [
-        { "id": "rum", "amount": 30, "unit": "ml" },
-        { "id": "orange-juice", "amount": 90, "unit": "ml" },
-        { "id": "sparkling-water", "amount": 60, "unit": "ml" }
-      ],
-      "tools": ["玻璃杯", "长勺"],
-      "steps": [
-        "杯中加满冰块，倒入朗姆酒。",
-        "加入橙汁，轻轻搅匀。",
-        "沿杯壁倒入气泡水，轻搅一下。"
-      ],
-      "tip": "朗姆酒、橙汁和气泡水约为 1∶3∶2。选无糖原味气泡水，橙汁偏甜时可多加一点。",
-      "sweet": 2,
-      "strength": 1
-    },
-    "pro": {
-      "tried": false,
-      "minutes": 5,
-      "items": [
-        { "id": "rum", "amount": 30, "unit": "ml" },
-        { "id": "fresh-orange", "amount": 80, "unit": "ml" },
-        { "id": "fresh-lime", "amount": 10, "unit": "ml" },
-        { "id": "sparkling-water", "amount": 60, "unit": "ml" }
-      ],
-      "tools": ["玻璃杯", "量酒器", "滤网", "长勺"],
-      "steps": [
-        "把鲜榨橙汁滤去籽和粗果肉。",
-        "杯中加冰，倒入朗姆酒和橙汁。",
-        "先加一半青柠汁，搅匀尝味，再按橙子的甜度补足。",
-        "沿杯壁加入无糖气泡水，轻轻提搅。"
-      ],
-      "tip": "现榨橙汁保留鲜橙香。青柠汁分两次加，橙子偏酸时就留下一半。",
-      "sweet": 1,
-      "strength": 1
-    }
-  },
-  {
-    "id": "peach-oolong",
-    "name": "白桃乌龙",
-    "en": "White Peach Oolong",
-    "tags": ["茶香", "果香", "气泡"],
-    "reason": "想先闻到白桃香，再慢慢喝到乌龙茶的回甘，就选这杯。",
-    "easy": {
-      "tried": false,
-      "minutes": 2,
-      "items": [
-        { "id": "gin", "amount": 30, "unit": "ml" },
-        { "id": "oolong", "amount": 60, "unit": "ml" },
-        { "id": "peach-soda", "amount": 90, "unit": "ml" }
-      ],
-      "tools": ["玻璃杯", "长勺"],
-      "steps": [
-        "杯中加满冰块，倒入金酒。",
-        "加入无糖乌龙茶，轻轻搅匀。",
-        "沿杯壁倒入白桃汽水，轻搅即可。"
-      ],
-      "tip": "金酒、茶和汽水约为 1∶2∶3。换成无糖白桃气泡水会少些甜味，茶的涩感也更明显。",
-      "sweet": 2,
-      "strength": 1
-    },
-    "pro": {
-      "tried": false,
-      "minutes": 5,
-      "items": [
-        { "id": "gin", "amount": 30, "unit": "ml" },
-        { "id": "peach-puree", "amount": 30, "unit": "ml" },
-        { "id": "cold-oolong", "amount": 60, "unit": "ml" },
-        { "id": "fresh-lemon", "amount": 5, "unit": "ml" },
-        { "id": "soda", "amount": 60, "unit": "ml" },
-        { "id": "syrup", "amount": 5, "unit": "ml", "optional": true }
-      ],
-      "tools": ["玻璃杯", "量酒器", "摇壶", "滤网", "长勺"],
-      "steps": [
-        "把金酒、白桃果泥、无糖冷泡乌龙茶和鲜柠檬汁倒入摇壶。",
-        "加冰摇匀，滤入装好新冰的杯中。",
-        "沿杯壁加入带气的无糖苏打水，轻搅。",
-        "先尝一口，桃子偏酸时再加糖浆搅匀。"
-      ],
-      "tip": "用果泥带出桃香，甜度靠糖浆单独调。茶要提前冷泡，带气的苏打水最后加，不进摇壶。",
-      "sweet": 1,
-      "strength": 1
-    }
-  },
-  {
-    "id": "jasmine-tonic",
-    "name": "茉莉金汤力",
-    "en": "Jasmine Gin & Tonic",
-    "tags": ["茶香", "气泡"],
-    "reason": "喜欢汤力水的微苦，也想闻到一点茉莉花香。",
-    "easy": {
-      "tried": false,
-      "minutes": 2,
-      "items": [
-        { "id": "gin", "amount": 30, "unit": "ml" },
-        { "id": "jasmine", "amount": 60, "unit": "ml" },
-        { "id": "tonic", "amount": 90, "unit": "ml" }
-      ],
-      "tools": ["玻璃杯", "长勺"],
-      "steps": [
-        "杯中加满冰块，倒入金酒。",
-        "加入无糖茉莉花茶，轻轻搅匀。",
-        "沿杯壁倒入汤力水，轻搅即可。"
-      ],
-      "tip": "金酒、茶和含糖汤力水约为 1∶2∶3。换无糖汤力水，苦味可能更突出。",
-      "sweet": 2,
-      "strength": 2
-    },
-    "pro": {
-      "tried": false,
-      "minutes": 4,
-      "items": [
-        { "id": "gin", "amount": 30, "unit": "ml" },
-        { "id": "cold-jasmine", "amount": 75, "unit": "ml" },
-        { "id": "tonic", "amount": 75, "unit": "ml" },
-        { "id": "lime-peel", "amount": 1, "unit": "片" }
-      ],
-      "tools": ["玻璃杯", "量酒器", "长勺"],
-      "steps": [
-        "杯中加冰，倒入金酒和提前冷泡的无糖茉莉花茶。",
-        "搅至杯壁变凉，沿杯壁倒入含糖汤力水，轻搅。",
-        "青柠皮绿色一面朝向杯口，轻捏出皮油后取走。"
-      ],
-      "tip": "增加冷泡茶的比例，让花香更清楚。只取薄薄一层绿皮，能补上柑橘香，又不增加酸味。",
-      "sweet": 1,
-      "strength": 2
-    }
-  },
-  {
-    "id": "lime-cola",
-    "name": "青柠可乐",
-    "en": "Lime & Cola",
-    "tags": ["果香", "气泡"],
-    "reason": "一角青柠挤进冰可乐，给熟悉的焦糖甜味添一点酸。",
-    "easy": {
-      "tried": false,
-      "minutes": 2,
-      "items": [
-        { "id": "rum", "amount": 30, "unit": "ml" },
-        { "id": "cola", "amount": 120, "unit": "ml" },
-        { "id": "lime", "amount": 0.25, "unit": "个" }
-      ],
-      "tools": ["玻璃杯", "长勺", "水果刀"],
-      "steps": [
-        "青柠切角，挤汁入杯。",
-        "加满冰块，倒入朗姆酒。",
-        "沿杯壁加入含糖可乐，轻轻搅匀。"
-      ],
-      "tip": "朗姆酒和可乐约为 1∶4。青柠只挤汁，果皮久泡容易发苦。",
-      "sweet": 3,
-      "strength": 2
-    }
-  },
-  {
-    "id": "lychee-jasmine",
-    "name": "荔枝茉莉",
-    "en": "Lychee Jasmine",
-    "tags": ["茶香", "果香"],
-    "reason": "用一口清茶接住荔枝的甜香，适合想歇一歇的傍晚。",
-    "easy": {
-      "tried": false,
-      "minutes": 2,
-      "items": [
-        { "id": "vodka", "amount": 30, "unit": "ml" },
-        { "id": "lychee-juice", "amount": 60, "unit": "ml" },
-        { "id": "jasmine", "amount": 90, "unit": "ml" }
-      ],
-      "tools": ["玻璃杯", "长勺"],
-      "steps": [
-        "杯中加满冰块，倒入伏特加。",
-        "加入荔枝汁，搅匀。",
-        "倒入无糖茉莉花茶，轻搅至杯壁变凉。"
-      ],
-      "tip": "伏特加、荔枝汁和茶约为 1∶2∶3。如果用加糖荔枝汁，可少放些果汁，补等量的茶。",
-      "sweet": 2,
-      "strength": 1
-    },
-    "pro": {
-      "tried": false,
-      "minutes": 6,
-      "items": [
-        { "id": "vodka", "amount": 30, "unit": "ml" },
-        { "id": "lychee", "amount": 60, "unit": "g" },
-        { "id": "cold-jasmine", "amount": 90, "unit": "ml" },
-        { "id": "fresh-lime", "amount": 5, "unit": "ml" }
-      ],
-      "tools": ["玻璃杯", "厨房秤", "量酒器", "摇壶", "长勺", "滤网"],
-      "steps": [
-        "荔枝剥皮去核，称出果肉，放入摇壶用勺背压出汁。",
-        "倒入伏特加、鲜青柠汁和一半无糖冷泡茉莉花茶，加冰摇匀。",
-        "滤入装冰的杯中，补入剩余茶汤，轻搅。"
-      ],
-      "tip": "鲜荔枝压出汁后再滤掉纤维，能留下果香。茶汤分两次加，最后一部分可按荔枝甜度增减。",
-      "sweet": 2,
-      "strength": 1
-    }
-  },
-  {
-    "id": "grapefruit",
-    "name": "西柚微风",
-    "en": "Grapefruit Breeze",
-    "tags": ["果香", "气泡"],
-    "reason": "西柚的酸苦搭配金酒的草木香，适合不爱甜的人。",
-    "easy": {
-      "tried": false,
-      "minutes": 2,
-      "items": [
-        { "id": "gin", "amount": 30, "unit": "ml" },
-        { "id": "grapefruit-juice", "amount": 90, "unit": "ml" },
-        { "id": "sparkling-water", "amount": 60, "unit": "ml" }
-      ],
-      "tools": ["玻璃杯", "长勺"],
-      "steps": [
-        "杯中加满冰块，倒入金酒。",
-        "加入西柚汁，轻轻搅匀。",
-        "沿杯壁倒入无糖气泡水，轻搅一下。"
-      ],
-      "tip": "金酒、西柚汁和气泡水约为 1∶3∶2。用不加糖的纯果汁，怕苦可以多添一点气泡水。",
-      "sweet": 1,
-      "strength": 2
-    }
-  },
-  {
-    "id": "coconut-pineapple",
-    "name": "椰香菠萝",
-    "en": "Coconut Pineapple",
-    "tags": ["果香"],
-    "reason": "椰汁的柔滑加上菠萝的酸甜，给晚餐配一点热带气息。",
-    "easy": {
-      "tried": false,
-      "minutes": 2,
-      "items": [
-        { "id": "rum", "amount": 30, "unit": "ml" },
-        { "id": "coconut", "amount": 60, "unit": "ml" },
-        { "id": "pineapple-juice", "amount": 90, "unit": "ml" }
-      ],
-      "tools": ["玻璃杯", "长勺"],
-      "steps": [
-        "杯中加冰，倒入朗姆酒。",
-        "摇匀整盒椰汁，按用量倒入杯中。",
-        "缓缓倒入菠萝汁，边倒边搅匀。"
-      ],
-      "tip": "朗姆酒、椰汁和菠萝汁约为 1∶2∶3。用不加糖的菠萝汁平衡椰汁的甜味。换椰子水会更清淡。",
-      "sweet": 3,
-      "strength": 1
-    }
-  },
-  {
-    "id": "lemon-tea",
-    "name": "柠檬冰茶",
-    "en": "Lemon Iced Tea",
-    "tags": ["茶香", "果香"],
-    "reason": "往冰红茶里挤一点鲜柠檬，给甜茶添一阵清香。",
-    "easy": {
-      "tried": false,
-      "minutes": 2,
-      "items": [
-        { "id": "vodka", "amount": 30, "unit": "ml" },
-        { "id": "iced-tea", "amount": 150, "unit": "ml" },
-        { "id": "lemon", "amount": 0.25, "unit": "个" }
-      ],
-      "tools": ["玻璃杯", "长勺", "水果刀"],
-      "steps": [
-        "柠檬切角，挤汁入杯，去掉籽。",
-        "加满冰块，倒入伏特加。",
-        "加入含糖冰红茶，搅匀。"
-      ],
-      "tip": "伏特加和冰红茶约为 1∶5。如果买的是柠檬味冰红茶，先挤一半柠檬汁试试酸度。",
-      "sweet": 2,
-      "strength": 1
-    }
-  },
-  {
-    "id": "grape-soda",
-    "name": "葡萄气泡",
-    "en": "Grape Fizz",
-    "tags": ["果香", "气泡"],
-    "reason": "葡萄汁染出一杯紫色，细密的气泡让浓果香轻盈一点。",
-    "easy": {
-      "tried": false,
-      "minutes": 2,
-      "items": [
-        { "id": "vodka", "amount": 30, "unit": "ml" },
-        { "id": "grape-juice", "amount": 60, "unit": "ml" },
-        { "id": "sparkling-water", "amount": 90, "unit": "ml" }
-      ],
-      "tools": ["玻璃杯", "长勺"],
-      "steps": [
-        "杯中加满冰块，倒入伏特加。",
-        "倒入葡萄汁，搅匀。",
-        "沿杯壁加入无糖气泡水，轻搅一下。"
-      ],
-      "tip": "伏特加、葡萄汁和气泡水约为 1∶2∶3。选无添加糖的紫葡萄汁，换白葡萄汁则颜色更浅。",
-      "sweet": 2,
-      "strength": 1
-    }
-  },
-  {
-    "id": "orange-oolong",
-    "name": "橙香乌龙",
-    "en": "Orange Oolong",
-    "tags": ["茶香", "果香", "无酒精"],
-    "reason": "手边有橙汁和一瓶无糖茶，就能调一杯冰果茶。",
-    "easy": {
-      "tried": false,
-      "minutes": 1,
-      "items": [
-        { "id": "orange-juice", "amount": 60, "unit": "ml" },
-        { "id": "oolong", "amount": 120, "unit": "ml" }
-      ],
-      "tools": ["玻璃杯", "长勺"],
-      "steps": [
-        "杯中放入冰块，倒入橙汁。",
-        "加入无糖乌龙茶，轻轻搅匀。"
-      ],
-      "tip": "橙汁和茶约为 1∶2。选不加糖的纯橙汁，喜欢果香更浓时可改成各一半。",
-      "sweet": 1,
-      "strength": 0
-    }
-  },
-  {
-    "id": "lime-jasmine",
-    "name": "青柠茉莉",
-    "en": "Lime Jasmine",
+    "id": "cold-peach",
+    "name": "白桃气泡冷泡茶",
+    "en": "Peach Oolong",
+    "author": "下厨房 · 若若卡",
+    "url": "https://m.xiachufang.com/recipe/104709065/",
+    "category": "无酒精",
+    "mode": "pro",
+    "tried": false,
     "tags": ["茶香", "果香", "气泡", "无酒精"],
-    "reason": "青柠的酸、茉莉的香和一杯冰气泡，适合配辛香的晚餐。",
-    "easy": {
-      "tried": false,
-      "minutes": 2,
-      "items": [
-        { "id": "lime", "amount": 0.25, "unit": "个" },
-        { "id": "jasmine", "amount": 120, "unit": "ml" },
-        { "id": "sparkling-water", "amount": 60, "unit": "ml" }
-      ],
-      "tools": ["玻璃杯", "长勺", "水果刀"],
-      "steps": [
-        "青柠切角，往杯中挤入果汁。",
-        "加入冰块和无糖茉莉花茶，搅匀。",
-        "沿杯壁加入无糖气泡水，轻搅即可。"
-      ],
-      "tip": "茶和气泡水约为 2∶1。喜欢淡一点的酸味，可以先只挤一半青柠汁。",
-      "sweet": 1,
-      "strength": 0
-    }
+    "sweet": 1,
+    "strength": 0,
+    "items": [
+      { "id": "peach-soda", "product": "元气森林白桃味苏打水", "amount": 1, "unit": "瓶" },
+      { "id": "leaves", "amount": 5, "max": 10, "unit": "g" }
+    ],
+    "tools": ["茶包袋", "冰箱"],
+    "steps": ["乌龙茶叶装入茶包，放入白桃味苏打水中。", "冷藏浸泡一晚，取出茶包。"],
+    "tip": "作者常用 8 g 茶叶，未标瓶容量。这里每份按一瓶计算。"
   },
   {
-    "id": "peach-lime",
-    "name": "白桃青柠",
-    "en": "Peach & Lime",
+    "id": "california",
+    "name": "加州之恋",
+    "en": "California Love",
+    "author": "下厨房 · 努力生活的缘缘",
+    "url": "https://m.xiachufang.com/recipe/107498533/",
+    "category": "居家调酒",
+    "mode": "easy",
+    "tried": false,
+    "tags": ["果香", "气泡"],
+    "sweet": 2,
+    "strength": 2,
+    "items": [
+      { "id": "rum", "amount": 45, "unit": "ml" },
+      { "id": "orange", "amount": 120, "unit": "ml" },
+      { "id": "sparkling", "perCup": "补满" }
+    ],
+    "tools": ["冰块", "玻璃杯", "长勺"],
+    "steps": ["杯中加冰，倒入朗姆酒和橙汁。", "以气泡水补足，喜欢的话加一角柠檬。"],
+    "tip": "原帖以橙汁加至八分满为参照。"
+  },
+  {
+    "id": "bombay-tonic",
+    "name": "经典金汤力",
+    "en": "Gin & Tonic",
+    "author": "Bombay Sapphire",
+    "url": "https://www.bombaysapphire.com/gin-cocktails/bombay-sapphire-and-tonic/23153/",
+    "category": "酒厂配方",
+    "mode": "easy",
+    "tried": false,
+    "tags": ["气泡"],
+    "sweet": 1,
+    "strength": 2,
+    "items": [
+      { "id": "gin", "product": "孟买蓝宝石金酒", "amount": 50, "unit": "ml" },
+      { "id": "tonic", "amount": 100, "unit": "ml" },
+      { "id": "lime", "amount": 1, "unit": "角" }
+    ],
+    "tools": ["冰块", "玻璃杯", "长勺"],
+    "steps": ["大冰块放满球形杯，加入金酒。", "挤青柠后把果角放入杯中，倒入汤力水。"],
+    "tip": "这里青柠需要挤汁，计入必需材料。"
+  },
+  {
+    "id": "peach-yakult",
+    "name": "桃汁乳酸伏特加",
+    "en": "Peach & Yakult",
+    "author": "下厨房 · 努力生活的缘缘",
+    "url": "https://m.xiachufang.com/recipe/107498533/",
+    "category": "居家调酒",
+    "mode": "easy",
+    "tried": false,
+    "tags": ["果香"],
+    "sweet": 3,
+    "strength": 1,
+    "items": [
+      { "id": "vodka", "amount": 30, "unit": "ml" },
+      { "id": "yakult", "amount": 100, "unit": "ml" },
+      { "id": "berry-peach", "perCup": "补满" }
+    ],
+    "tools": ["冰块", "玻璃杯", "长勺"],
+    "steps": ["杯子放冰，先混合伏特加和养乐多。", "用莓莓桃桃果汁加满。"],
+    "tip": "原帖名为「少女心事」，果汁的量由杯型决定。"
+  },
+  {
+    "id": "cuba-libre",
+    "name": "自由古巴",
+    "en": "Cuba Libre",
+    "author": "IBA",
+    "url": "https://iba-world.com/iba-cocktail/cuba-libre/",
+    "category": "经典酒谱",
+    "mode": "easy",
+    "tried": false,
+    "tags": ["果香", "气泡"],
+    "sweet": 2,
+    "strength": 2,
+    "items": [
+      { "id": "white-rum", "amount": 50, "unit": "ml" },
+      { "id": "cola", "amount": 120, "unit": "ml" },
+      { "id": "lime-juice", "alternatives": ["lime"], "amount": 10, "unit": "ml" }
+    ],
+    "tools": ["冰块", "玻璃杯", "长勺"],
+    "steps": ["高球杯里加满冰，倒入白朗姆酒和鲜青柠汁。", "加入可乐，可用一角青柠装饰。"],
+    "tip": "原方按鲜汁体积计量。"
+  },
+  {
+    "id": "lychee-ice",
+    "name": "荔枝茉莉冰茶",
+    "en": "Lychee Jasmine",
+    "author": "下厨房 · 菜厨风哥",
+    "url": "https://m.xiachufang.com/recipe/107567230/",
+    "category": "无酒精",
+    "mode": "pro",
+    "tried": false,
+    "tags": ["茶香", "果香", "无酒精"],
+    "sweet": 2,
+    "strength": 0,
+    "items": [
+      { "id": "lychee", "amount": 4, "unit": "颗" },
+      { "id": "jasmine", "amount": 300, "approx": true, "unit": "ml" },
+      { "id": "syrup", "product": "冰糖糖浆", "amount": 5, "approx": true, "unit": "ml" },
+      { "id": "lime", "optional": true, "amount": 0.5, "unit": "个" }
+    ],
+    "tools": ["玻璃杯", "捣棒", "长勺"],
+    "steps": ["荔枝去核压出汁水，可按喜好挤入青柠汁。", "加冰糖糖浆，倒入冷藏的茉莉花茶搅匀。"],
+    "tip": "原方用大荔枝，青柠可以不放。"
+  },
+  {
+    "id": "screwdriver",
+    "name": "螺丝起子",
+    "en": "Screwdriver",
+    "author": "下厨房 · Sara7988",
+    "url": "https://m.xiachufang.com/recipe/106975274/",
+    "also": "https://www.bilibili.com/video/BV1te411V7P5/",
+    "category": "居家调酒",
+    "mode": "pro",
+    "tried": false,
+    "tags": ["果香"],
+    "sweet": 2,
+    "strength": 2,
+    "items": [
+      { "id": "vodka", "amount": 45, "unit": "ml" },
+      { "id": "orange", "amount": 90, "unit": "ml" }
+    ],
+    "tools": ["冰块", "摇壶", "玻璃杯"],
+    "steps": ["先把酒杯冰镇。", "将伏特加和橙汁加冰摇匀，倒入已去掉融水的杯中。"],
+    "tip": "另一份视频也采用 1∶2，比对时注意橙皮装饰的差别。"
+  },
+  {
+    "id": "gin-jasmine",
+    "name": "金茉莉",
+    "en": "Gin Jasmine",
+    "author": "下厨房 · 业余调酒喵",
+    "url": "https://m.xiachufang.com/recipe/107069728/",
+    "category": "居家调酒",
+    "mode": "pro",
+    "tried": false,
+    "tags": ["茶香"],
+    "sweet": 2,
+    "strength": 2,
+    "items": [
+      { "id": "gin", "amount": 30, "unit": "ml" },
+      { "id": "jasmine-oolong", "amount": 80, "unit": "ml" },
+      { "id": "syrup", "amount": 20, "unit": "ml" },
+      { "id": "lemon-juice", "alternatives": ["lemon"], "amount": 10, "unit": "ml" }
+    ],
+    "tools": ["冰块", "玻璃杯", "长勺"],
+    "steps": ["杯里加冰，倒入金酒和茉莉乌龙茶。", "接着加入糖浆和柠檬汁。"],
+    "tip": "用的是茉莉乌龙茶，原方没有汤力水。"
+  },
+  {
+    "id": "dark-n-stormy",
+    "name": "暗黑风暴",
+    "en": "Dark ’n’ Stormy",
+    "author": "IBA",
+    "url": "https://iba-world.com/iba-cocktail/dark-n-stormy/",
+    "category": "经典酒谱",
+    "mode": "pro",
+    "tried": false,
+    "tags": ["气泡"],
+    "sweet": 2,
+    "strength": 3,
+    "items": [
+      { "id": "dark-rum", "product": "Goslings 黑朗姆酒", "amount": 60, "unit": "ml" },
+      { "id": "ginger-beer", "amount": 100, "unit": "ml" }
+    ],
+    "tools": ["冰块", "玻璃杯", "长勺"],
+    "steps": ["高杯加满冰，先倒入姜汁啤酒。", "缓缓倒入朗姆酒，使其浮在上层。"],
+    "tip": "可配一片青柠。"
+  },
+  {
+    "id": "yakult-tea",
+    "name": "养乐多茉莉绿",
+    "en": "Yakult Green Tea",
+    "author": "下厨房 · 小阿颂",
+    "url": "https://m.xiachufang.com/recipe/106530232/",
+    "category": "无酒精",
+    "mode": "easy",
+    "tried": false,
+    "tags": ["茶香", "果香", "气泡", "无酒精"],
+    "sweet": 3,
+    "strength": 0,
+    "items": [
+      { "id": "yakult", "amount": 2, "unit": "瓶" },
+      { "id": "green", "amount": 0.5, "unit": "瓶" },
+      { "id": "sprite", "amount": 200, "unit": "ml" },
+      { "id": "lemon", "amount": 0.5, "unit": "个" }
+    ],
+    "tools": ["冰块", "玻璃杯", "长勺"],
+    "steps": ["切一片柠檬留作装饰，其余挤汁。", "混合柠檬汁、雪碧、养乐多和茉莉清茶，按喜好加冰。"],
+    "tip": "保留作者按瓶计量的方式，记录自己使用的瓶装规格。"
+  },
+  {
+    "id": "sea-breeze",
+    "name": "海风",
+    "en": "Sea Breeze",
+    "author": "IBA",
+    "url": "https://iba-world.com/iba-cocktail/sea-breeze/",
+    "category": "经典酒谱",
+    "mode": "easy",
+    "tried": false,
+    "tags": ["果香"],
+    "sweet": 2,
+    "strength": 1,
+    "items": [
+      { "id": "vodka", "amount": 40, "unit": "ml" },
+      { "id": "cranberry", "amount": 120, "unit": "ml" },
+      { "id": "grapefruit", "amount": 30, "unit": "ml" }
+    ],
+    "tools": ["冰块", "玻璃杯", "长勺"],
+    "steps": ["将伏特加倒入装满冰的高球杯。", "依次兑入蔓越莓汁和西柚汁。"],
+    "tip": "可选橙皮和樱桃装饰。"
+  },
+  {
+    "id": "white-moon",
+    "name": "椰子水朗姆酸",
+    "en": "Coconut Rum Sour",
+    "author": "下厨房 · 努力生活的缘缘",
+    "url": "https://m.xiachufang.com/recipe/107498533/",
+    "category": "居家调酒",
+    "mode": "pro",
+    "tried": false,
+    "tags": ["果香"],
+    "sweet": 2,
+    "strength": 2,
+    "items": [
+      { "id": "rum", "amount": 30, "unit": "ml" },
+      { "id": "coconut-water", "amount": 90, "unit": "ml" },
+      { "id": "syrup", "amount": 10, "unit": "ml" },
+      { "id": "lemon-juice", "alternatives": ["lemon"], "amount": 15, "unit": "ml" }
+    ],
+    "tools": ["冰块", "摇壶", "滤网", "玻璃杯"],
+    "steps": ["把四种液体加冰摇和。", "另取杯装六分满的冰，滤入酒液。"],
+    "tip": "原帖名为「白月光」，用清透的椰子水。"
+  },
+  {
+    "id": "kaku",
+    "name": "角瓶嗨棒",
+    "en": "Kaku Highball",
+    "author": "三得利",
+    "url": "https://www.suntory.co.jp/customer/faq/007355.html",
+    "category": "酒厂配方",
+    "mode": "easy",
+    "tried": false,
+    "tags": ["气泡"],
+    "sweet": 1,
+    "strength": 2,
+    "items": [
+      { "id": "whisky", "product": "三得利角瓶威士忌", "amount": 45, "unit": "ml" },
+      { "id": "sparkling", "amount": 135, "max": 180, "unit": "ml" }
+    ],
+    "tools": ["冰块", "玻璃杯", "长勺"],
+    "steps": ["先把气泡水充分冷藏。", "用一份威士忌兑三到四份气泡水，尽量少搅。"],
+    "tip": "品牌建议比例为 1∶3 至 1∶4，按角瓶 45 ml 的示例列量。"
+  },
+  {
+    "id": "cosmopolitan",
+    "name": "大都会",
+    "en": "Cosmopolitan",
+    "author": "IBA",
+    "url": "https://iba-world.com/iba-cocktail/cosmopolitan/",
+    "category": "经典酒谱",
+    "mode": "pro",
+    "tried": false,
+    "tags": ["果香"],
+    "sweet": 2,
+    "strength": 3,
+    "items": [
+      { "id": "citron", "amount": 40, "unit": "ml" },
+      { "id": "cointreau", "amount": 15, "unit": "ml" },
+      { "id": "lime-juice", "alternatives": ["lime"], "amount": 15, "unit": "ml" },
+      { "id": "cranberry", "amount": 30, "unit": "ml" }
+    ],
+    "tools": ["冰块", "摇壶", "滤网", "鸡尾酒杯"],
+    "steps": ["摇壶加入冰和所有液体，充分摇匀。", "滤进大鸡尾酒杯，点缀柠檬皮。"],
+    "tip": "原方为柠檬味伏特加，普通伏特加不能完全匹配。"
+  },
+  {
+    "id": "grape-fizz",
+    "name": "葡萄柠檬气泡水",
+    "en": "Grape Fizz",
+    "author": "下厨房 · _蟹黄小笼包_",
+    "url": "https://m.xiachufang.com/recipe/106653415/",
+    "category": "无酒精",
+    "mode": "easy",
+    "tried": false,
     "tags": ["果香", "气泡", "无酒精"],
-    "reason": "一角青柠给甜甜的白桃汽水添一点清酸。",
-    "easy": {
-      "tried": false,
-      "minutes": 1,
-      "items": [
-        { "id": "peach-soda", "amount": 180, "unit": "ml" },
-        { "id": "lime", "amount": 0.25, "unit": "个" }
-      ],
-      "tools": ["玻璃杯", "长勺", "水果刀"],
-      "steps": [
-        "青柠切角，挤汁入杯，再放满冰块。",
-        "沿杯壁倒入冰镇的含糖白桃汽水，轻搅即可。"
-      ],
-      "tip": "一小杯汽水配四分之一个青柠。换无糖白桃气泡水会少些甜味，青柠汁从一半开始加。",
-      "sweet": 3,
-      "strength": 0
-    }
+    "sweet": 2,
+    "strength": 0,
+    "items": [
+      { "id": "grape", "product": "汇源葡萄汁", "amount": 200, "unit": "ml" },
+      { "id": "sparkling", "amount": 150, "unit": "ml" },
+      { "id": "lemon", "amount": 1, "max": 2, "unit": "片", "extra": "装饰" }
+    ],
+    "tools": ["冰块", "玻璃杯", "长勺"],
+    "steps": ["给杯子加冰，倒入葡萄汁。", "再倒气泡水，用柠檬片点缀。"],
+    "tip": "柠檬用于点缀，不计入缺料。"
+  },
+  {
+    "id": "spiced-pineapple",
+    "name": "香料朗姆菠萝",
+    "en": "Spiced Pineapple",
+    "author": "BACARDÍ",
+    "url": "https://www.bacardi.com/uk/en/rum-cocktails/spiced-rum-and-pineapple/",
+    "category": "酒厂配方",
+    "mode": "easy",
+    "tried": false,
+    "tags": ["果香"],
+    "sweet": 3,
+    "strength": 2,
+    "items": [
+      { "id": "spiced-rum", "product": "百加得 Spiced 香料朗姆酒", "amount": 50, "unit": "ml" },
+      { "id": "pineapple", "amount": 100, "unit": "ml" }
+    ],
+    "tools": ["冰块", "玻璃杯", "长勺"],
+    "steps": ["装冰后加入香料朗姆酒和菠萝汁。", "轻搅，可放一角菠萝和菠萝叶。"],
+    "tip": "原方使用带香料风味的朗姆酒。"
+  },
+  {
+    "id": "mimosa",
+    "name": "含羞草",
+    "en": "Mimosa",
+    "author": "IBA",
+    "url": "https://iba-world.com/iba-cocktail/mimosa/",
+    "category": "经典酒谱",
+    "mode": "pro",
+    "tried": false,
+    "tags": ["果香", "气泡"],
+    "sweet": 2,
+    "strength": 1,
+    "items": [
+      { "id": "fresh-orange", "amount": 75, "unit": "ml" },
+      { "id": "prosecco", "amount": 75, "unit": "ml" }
+    ],
+    "tools": ["笛形杯", "长勺"],
+    "steps": ["笛形杯中先倒鲜橙汁，缓缓加入普罗塞克。", "轻搅，可用橙皮点缀。"],
+    "tip": "两种原料等量。"
+  },
+  {
+    "id": "blackcurrant",
+    "name": "黑加仑乌龙",
+    "en": "Cassis Oolong",
+    "author": "下厨房 · 鸡尾酒单",
+    "url": "https://m.xiachufang.com/recipe/105829175/",
+    "category": "居家调酒",
+    "mode": "easy",
+    "tried": false,
+    "tags": ["茶香", "果香"],
+    "sweet": 3,
+    "strength": 2,
+    "items": [
+      { "id": "cassis", "amount": 45, "unit": "ml" },
+      { "id": "zero-oolong", "perCup": "至杯高2/3" }
+    ],
+    "tools": ["冰块", "玻璃杯", "长勺"],
+    "steps": ["先冰镇杯子，放冰后倒入无糖乌龙茶。", "再倒黑加仑利口酒。"],
+    "tip": "原帖以杯高计量，未注明杯子容量。"
+  },
+  {
+    "id": "orange-cola",
+    "name": "橙汁可乐伏特加",
+    "en": "Orange Cola",
+    "author": "下厨房 · Hellim",
+    "url": "https://m.xiachufang.com/recipe/106422727/",
+    "category": "居家调酒",
+    "mode": "easy",
+    "tried": false,
+    "tags": ["果香", "气泡"],
+    "sweet": 3,
+    "strength": 1,
+    "items": [
+      { "id": "vodka", "amount": 25, "unit": "ml" },
+      { "id": "orange", "amount": 250, "approx": true, "unit": "ml" },
+      { "id": "cola", "amount": 150, "approx": true, "unit": "ml" }
+    ],
+    "tools": ["冰块", "玻璃杯", "长勺"],
+    "steps": ["杯中放八分冰，先倒入伏特加和橙汁。", "再加可乐轻搅，按喜好放柠檬片。"],
+    "tip": "原帖两杯合计伏特加 50 ml、橙汁约 500 ml、可乐约 300 ml。这里等分为单杯。"
+  },
+  {
+    "id": "coconut-coffee",
+    "name": "椰子水冰美式",
+    "en": "Coconut Espresso",
+    "author": "下厨房 · 一羁红尘",
+    "url": "https://m.xiachufang.com/recipe/107593120/",
+    "category": "无酒精",
+    "mode": "easy",
+    "tried": false,
+    "tags": ["果香", "无酒精"],
+    "sweet": 1,
+    "strength": 0,
+    "items": [
+      { "id": "espresso", "amount": 26, "max": 30, "unit": "g" },
+      { "id": "coconut-water", "perCup": "浓缩的5–6倍" }
+    ],
+    "tools": ["冰块", "玻璃杯", "长勺"],
+    "steps": ["萃取浓缩咖啡，称出实际重量。", "按比例兑入椰子水，最后加冰。"],
+    "tip": "原帖用 27 g 浓缩示范，椰子水随咖啡重量一起算。"
+  },
+  {
+    "id": "paloma",
+    "name": "帕洛玛",
+    "en": "Paloma",
+    "author": "IBA",
+    "url": "https://iba-world.com/iba-cocktail/paloma/",
+    "category": "经典酒谱",
+    "mode": "easy",
+    "tried": false,
+    "tags": ["果香", "气泡"],
+    "sweet": 2,
+    "strength": 2,
+    "items": [
+      { "id": "tequila", "product": "100%龙舌兰酒", "amount": 50, "unit": "ml" },
+      { "id": "lime-juice", "alternatives": ["lime"], "amount": 5, "unit": "ml" },
+      { "id": "salt", "amount": 1, "unit": "撮" },
+      { "id": "grapefruit-soda", "amount": 100, "unit": "ml" }
+    ],
+    "tools": ["冰块", "玻璃杯", "长勺"],
+    "steps": ["高杯中加入龙舌兰酒和青柠汁。", "放入冰和盐，倒入粉西柚汽水，轻轻搅拌。"],
+    "tip": "原方使用西柚汽水，不等同于纯西柚汁。"
+  },
+  {
+    "id": "pina-light",
+    "name": "椰林飘香 · 果汁版",
+    "en": "Pineapple Colada",
+    "author": "下厨房 · Monica51",
+    "url": "https://m.xiachufang.com/recipe/104631268/",
+    "category": "居家调酒",
+    "mode": "pro",
+    "tried": false,
+    "tags": ["果香"],
+    "sweet": 2,
+    "strength": 2,
+    "items": [
+      { "id": "white-rum", "amount": 30, "unit": "ml" },
+      { "id": "coconut", "amount": 30, "unit": "ml" },
+      { "id": "pineapple", "amount": 90, "unit": "ml" }
+    ],
+    "tools": ["冰块", "摇壶", "玻璃杯"],
+    "steps": ["酒杯预冷，三种液体加冰摇和。", "倒入酒杯，用菠萝片点缀。"],
+    "tip": "采用作者明确列出的果汁比例，区别于用菠萝果肉搅打的版本。"
+  },
+  {
+    "id": "vodka-tonic",
+    "name": "伏特加汤力",
+    "en": "Vodka Tonic",
+    "author": "Absolut",
+    "url": "https://www.absolutdrinks.com/en/drinks/vodka-tonic/",
+    "category": "酒厂配方",
+    "mode": "easy",
+    "tried": false,
+    "tags": ["气泡"],
+    "sweet": 1,
+    "strength": 2,
+    "items": [
+      { "id": "vodka", "product": "绝对伏特加", "perCup": "1份" },
+      { "id": "tonic", "perCup": "2 或 3 份" }
+    ],
+    "tools": ["冰块", "玻璃杯", "长勺"],
+    "steps": ["高杯加冰，倒入伏特加。", "加汤力水，用青柠角装饰。"],
+    "tip": "按品牌页建议比例 1∶2 或 1∶3，统一使用同一量具。"
+  },
+  {
+    "id": "tea-sake",
+    "name": "乌龙茶割",
+    "en": "Oolong Sake",
+    "author": "下厨房 · 狂飲",
+    "url": "https://m.xiachufang.com/recipe/104283972/",
+    "category": "居家调酒",
+    "mode": "easy",
+    "tried": false,
+    "tags": ["茶香"],
+    "sweet": 1,
+    "strength": 1,
+    "items": [
+      { "id": "sake", "perCup": "2份" },
+      { "id": "oolong", "perCup": "8份" }
+    ],
+    "tools": ["冰块", "玻璃杯", "长勺"],
+    "steps": ["高杯放少量冰，加入清酒。", "按茶与酒 8∶2 加入冰镇乌龙茶。"],
+    "tip": "原帖的长饮杯用清酒 30–45 ml，再以冰茶补满。"
+  },
+  {
+    "id": "tequila-sunrise",
+    "name": "龙舌兰日出",
+    "en": "Tequila Sunrise",
+    "author": "IBA",
+    "url": "https://iba-world.com/iba-cocktail/tequila-sunrise/",
+    "category": "经典酒谱",
+    "mode": "pro",
+    "tried": false,
+    "tags": ["果香"],
+    "sweet": 3,
+    "strength": 2,
+    "items": [
+      { "id": "tequila", "amount": 45, "unit": "ml" },
+      { "id": "fresh-orange", "amount": 90, "unit": "ml" },
+      { "id": "grenadine", "amount": 15, "unit": "ml" }
+    ],
+    "tools": ["冰块", "玻璃杯", "长勺"],
+    "steps": ["在装冰的高球杯中加入龙舌兰酒与鲜橙汁。", "最后加入石榴糖浆，保留自然沉降的渐变。"],
+    "tip": "原方要求加入糖浆后不再搅动。"
+  },
+  {
+    "id": "coco-pineapple",
+    "name": "椰味朗姆菠萝",
+    "en": "Coconut Pineapple",
+    "author": "BACARDÍ",
+    "url": "https://www.bacardi.com/uk/en/rum-cocktails/coconut-and-pineapple/",
+    "category": "酒厂配方",
+    "mode": "easy",
+    "tried": false,
+    "tags": ["果香"],
+    "sweet": 3,
+    "strength": 1,
+    "items": [
+      { "id": "coconut-rum", "product": "百加得 Coconut 椰味朗姆酒", "amount": 50, "unit": "ml" },
+      { "id": "pineapple", "amount": 150, "unit": "ml" }
+    ],
+    "tools": ["冰块", "玻璃杯", "长勺"],
+    "steps": ["高杯中加冰，先倒椰味朗姆酒。", "再倒入菠萝汁，搅匀。"],
+    "tip": "椰味来自酒本身，不另外加入椰汁。"
+  },
+  {
+    "id": "mint-tonic",
+    "name": "薄荷柠檬金汤力",
+    "en": "Mint Gin & Tonic",
+    "author": "下厨房 · 新华路一枝花",
+    "url": "https://m.xiachufang.com/recipe/104604802/",
+    "category": "居家调酒",
+    "mode": "easy",
+    "tried": false,
+    "tags": ["果香", "气泡"],
+    "sweet": 1,
+    "strength": 1,
+    "items": [
+      { "id": "gin", "amount": 30, "unit": "ml" },
+      { "id": "tonic", "amount": 250, "unit": "ml" },
+      { "id": "lemon", "amount": 1, "unit": "片" },
+      { "id": "mint", "amount": 1, "unit": "片" }
+    ],
+    "tools": ["冰块", "玻璃杯", "长勺"],
+    "steps": ["冰杯中放入金酒，加汤力水。", "放入一片薄荷和柠檬片。"],
+    "tip": "用料表列出汤力水 250 ml，步骤为加满。"
+  },
+  {
+    "id": "grapefruit-yakult",
+    "name": "养乐多西柚汤力",
+    "en": "Pomelo Tonic",
+    "author": "下厨房 · 鸡尾酒单",
+    "url": "https://m.xiachufang.com/recipe/105820037/",
+    "category": "居家调酒",
+    "mode": "pro",
+    "tried": false,
+    "tags": ["果香", "气泡"],
+    "sweet": 2,
+    "strength": 2,
+    "items": [
+      { "id": "vodka", "amount": 60, "unit": "ml" },
+      { "id": "grapefruit", "amount": 100, "unit": "ml" },
+      { "id": "yakult", "amount": 1, "unit": "罐" },
+      { "id": "grapefruit-fruit", "perCup": "适量" },
+      { "id": "tonic", "perCup": "补满" }
+    ],
+    "tools": ["冰块", "玻璃杯", "长勺"],
+    "steps": ["西柚肉去掉白膜铺在杯底，加冰。", "倒入伏特加、养乐多和西柚汁，汤力水补满后拌匀。"],
+    "tip": "罐装饮料容量未注明，按实际包装记录。"
+  },
+  {
+    "id": "sprite-mint",
+    "name": "雪碧薄荷朗姆",
+    "en": "Mint & Sprite",
+    "author": "下厨房 · 陈小朵的小饭桌",
+    "url": "https://m.xiachufang.com/recipe/104718022/",
+    "category": "居家调酒",
+    "mode": "easy",
+    "tried": false,
+    "tags": ["果香", "气泡"],
+    "sweet": 2,
+    "strength": 1,
+    "items": [
+      { "id": "rum", "amount": 15, "unit": "ml" },
+      { "id": "sprite-zero", "alternatives": ["sparkling"], "amount": 1, "unit": "杯" },
+      { "id": "lemon", "product": "柠檬或青柠", "alternatives": ["lime"], "amount": 0.5, "unit": "个" },
+      { "id": "mint", "amount": 5, "approx": true, "unit": "片" }
+    ],
+    "tools": ["冰块", "玻璃杯", "长勺"],
+    "steps": ["挤入柠檬或青柠汁，轻拍薄荷后放入杯中。", "加冰，再倒入朗姆酒和无糖雪碧。"],
+    "tip": "原帖也允许用含气苏打水，未标杯容量。"
+  },
+  {
+    "id": "orange-tea",
+    "name": "橙 C 冰茶",
+    "en": "Jasmine Orange",
+    "author": "下厨房 · 夏莯琳",
+    "url": "https://m.xiachufang.com/recipe/107395469/",
+    "category": "无酒精",
+    "mode": "easy",
+    "tried": false,
+    "tags": ["茶香", "果香", "无酒精"],
+    "sweet": 2,
+    "strength": 0,
+    "items": [
+      { "id": "orange", "amount": 100, "max": 120, "unit": "ml" },
+      { "id": "jasmine", "amount": 100, "max": 120, "unit": "ml" },
+      { "id": "syrup", "optional": true, "amount": 0, "max": 25, "unit": "ml" },
+      { "id": "water", "perCup": "补满", "extra": "常备" }
+    ],
+    "tools": ["冰块", "玻璃杯", "长勺"],
+    "steps": ["按用料表备好橙汁、茉莉花茶和可选糖浆。", "杯内放八分冰，兑入材料后加水补满。"],
+    "tip": "原文给出茶底 1∶40 和用量范围，兑制顺序为本站整理。"
+  },
+  {
+    "id": "absolut-cran",
+    "name": "伏特加蔓越莓",
+    "en": "Vodka Cranberry",
+    "author": "Absolut",
+    "url": "https://www.absolutdrinks.com/en/drinks/vodka-cranberry/",
+    "category": "酒厂配方",
+    "mode": "easy",
+    "tried": false,
+    "tags": ["果香"],
+    "sweet": 2,
+    "strength": 1,
+    "items": [
+      { "id": "vodka", "product": "绝对伏特加", "amount": 45, "unit": "ml" },
+      { "id": "sweet-cranberry", "amount": 150, "unit": "ml" }
+    ],
+    "tools": ["冰块", "玻璃杯", "长勺"],
+    "steps": ["伏特加和加糖蔓越莓汁先后倒进装冰的高球杯。", "用青柠角装饰。"],
+    "tip": "采用品牌页的毫升值，原料为加糖果汁。"
+  },
+  {
+    "id": "mojito",
+    "name": "莫吉托",
+    "en": "Mojito",
+    "author": "IBA",
+    "url": "https://iba-world.com/iba-cocktail/mojito/",
+    "category": "经典酒谱",
+    "mode": "pro",
+    "tried": false,
+    "tags": ["果香", "气泡"],
+    "sweet": 2,
+    "strength": 2,
+    "items": [
+      { "id": "white-rum", "product": "古巴白朗姆酒", "amount": 45, "unit": "ml" },
+      { "id": "lime-juice", "alternatives": ["lime"], "amount": 20, "unit": "ml" },
+      { "id": "mint", "amount": 6, "unit": "枝" },
+      { "id": "sugar", "product": "白蔗糖", "amount": 2, "unit": "茶匙" },
+      { "id": "sparkling", "perCup": "补满" }
+    ],
+    "tools": ["冰块", "玻璃杯", "长勺"],
+    "steps": [
+      "杯中把薄荷枝、糖和鲜青柠汁混合。",
+      "先放少量苏打水，加满冰，再倒入朗姆酒。",
+      "用带气苏打水补足，轻搅。"
+    ],
+    "tip": "原方薄荷按枝计，糖用茶匙量取。"
+  },
+  {
+    "id": "jameson",
+    "name": "尊美醇姜汁青柠",
+    "en": "Jameson Ginger & Lime",
+    "author": "Jameson",
+    "url": "https://www.jamesonwhiskey.com/en-us/cocktail-recipes/jameson-ginger-lime/",
+    "category": "酒厂配方",
+    "mode": "easy",
+    "tried": false,
+    "tags": ["果香", "气泡"],
+    "sweet": 2,
+    "strength": 2,
+    "items": [
+      { "id": "irish", "product": "尊美醇 Original", "amount": 60, "unit": "ml" },
+      { "id": "ginger-ale", "amount": 120, "unit": "ml" },
+      { "id": "lime", "amount": 1, "unit": "角" }
+    ],
+    "tools": ["冰块", "玻璃杯", "长勺"],
+    "steps": ["高杯装满冰，加入威士忌和姜汁汽水，略搅。", "挤入青柠汁后将果角也放进杯中。"],
+    "tip": "取品牌页公制用料表的 60 和 120 ml。页面另述 1∶3，未将两种量法混用。"
+  },
+  {
+    "id": "cran-jasmine",
+    "name": "蔓越莓茉莉酒",
+    "en": "Jasmine Cranberry",
+    "author": "下厨房 · 上海 海静子",
+    "url": "https://m.xiachufang.com/recipe/105941043/",
+    "category": "居家调酒",
+    "mode": "pro",
+    "tried": false,
+    "tags": ["茶香", "果香"],
+    "sweet": 2,
+    "strength": 1,
+    "items": [
+      { "id": "vodka", "amount": 10, "unit": "g" },
+      { "id": "flowers", "amount": 10, "unit": "朵" },
+      { "id": "water", "product": "热水", "amount": 30, "unit": "g", "extra": "常备" },
+      { "id": "cranberry", "amount": 100, "unit": "g" }
+    ],
+    "tools": ["热水", "耐热杯", "勺子"],
+    "steps": ["用热水浸泡干茉莉花，盖好放凉。", "加入蔓越莓汁与伏特加，轻轻拌匀。"],
+    "tip": "按原帖用克称量，作者使用 275 ml 杯。"
+  },
+  {
+    "id": "chi-chi",
+    "name": "奇奇",
+    "en": "Chi Chi",
+    "author": "下厨房 · 吊带酒鬼",
+    "url": "https://m.xiachufang.com/recipe/104722533/",
+    "category": "居家调酒",
+    "mode": "pro",
+    "tried": false,
+    "tags": ["果香"],
+    "sweet": 3,
+    "strength": 2,
+    "items": [
+      { "id": "vodka", "amount": 30, "unit": "ml" },
+      { "id": "pineapple", "amount": 80, "unit": "ml" },
+      { "id": "coconut", "amount": 45, "unit": "ml" }
+    ],
+    "tools": ["碎冰", "摇壶", "玻璃杯"],
+    "steps": ["将伏特加、菠萝汁和椰汁一起摇匀。", "倒入碎冰杯，可用菠萝片装饰。"],
+    "tip": "这里使用伏特加，与朗姆酒版本不同。"
+  },
+  {
+    "id": "gin-fizz",
+    "name": "金菲士",
+    "en": "Gin Fizz",
+    "author": "IBA",
+    "url": "https://iba-world.com/iba-cocktail/gin-fizz/",
+    "category": "经典酒谱",
+    "mode": "pro",
+    "tried": false,
+    "tags": ["果香", "气泡"],
+    "sweet": 1,
+    "strength": 2,
+    "items": [
+      { "id": "gin", "amount": 45, "unit": "ml" },
+      {
+        "id": "lemon-juice",
+        "product": "鲜柠檬汁",
+        "alternatives": ["lemon"],
+        "amount": 30,
+        "unit": "ml"
+      },
+      { "id": "syrup", "amount": 10, "unit": "ml" },
+      { "id": "sparkling", "perCup": "少量" }
+    ],
+    "tools": ["冰块", "摇壶", "滤网", "长杯"],
+    "steps": ["金酒、鲜柠檬汁和糖浆加冰摇匀。", "滤入细长杯，最后补少量带气苏打水。"],
+    "tip": "成品杯不留冰，苏打水不进摇壶。"
+  },
+  {
+    "id": "first-love",
+    "name": "初恋",
+    "en": "First Love",
+    "author": "下厨房 · 努力生活的缘缘",
+    "url": "https://m.xiachufang.com/recipe/107498533/",
+    "category": "居家调酒",
+    "mode": "easy",
+    "tried": false,
+    "tags": ["果香", "气泡"],
+    "sweet": 3,
+    "strength": 1,
+    "items": [
+      { "id": "rum", "amount": 30, "unit": "ml" },
+      { "id": "lemon-c", "perCup": "至六分满" },
+      { "id": "grape-soda", "product": "元气森林葡萄气泡水", "perCup": "补满" }
+    ],
+    "tools": ["冰块", "玻璃杯", "长勺"],
+    "steps": ["冰杯中先倒朗姆酒，加柠檬水溶 C 至六分满。", "再用葡萄气泡水补满。"],
+    "tip": "原帖没有给杯子容量，分次兑入即可。"
+  },
+  {
+    "id": "bellini",
+    "name": "贝利尼",
+    "en": "Bellini",
+    "author": "IBA",
+    "url": "https://iba-world.com/iba-cocktail/bellini/",
+    "category": "经典酒谱",
+    "mode": "pro",
+    "tried": false,
+    "tags": ["果香", "气泡"],
+    "sweet": 2,
+    "strength": 1,
+    "items": [
+      { "id": "prosecco", "amount": 100, "unit": "ml" },
+      { "id": "peach-puree", "amount": 50, "unit": "ml" }
+    ],
+    "tools": ["冰块", "调酒杯", "长勺", "笛形杯"],
+    "steps": ["调酒杯中放冰和白桃果泥，再倒入普罗塞克。", "轻轻搅拌后倒进冷藏过的笛形杯。"],
+    "tip": "原料为白桃果泥，不能按白桃汽水匹配。"
+  },
+  {
+    "id": "bacardi-cola",
+    "name": "白朗姆可乐",
+    "en": "Rum & Cola",
+    "author": "BACARDÍ",
+    "url": "https://www.bacardi.com/uk/en/rum-cocktails/bacardi-and-cola/",
+    "category": "酒厂配方",
+    "mode": "easy",
+    "tried": false,
+    "tags": ["气泡"],
+    "sweet": 3,
+    "strength": 2,
+    "items": [
+      { "id": "white-rum", "product": "百加得 Carta Blanca 白朗姆酒", "amount": 50, "unit": "ml" },
+      { "id": "cola", "amount": 100, "unit": "ml" }
+    ],
+    "tools": ["冰块", "玻璃杯", "长勺"],
+    "steps": ["装满冰块的高杯里先倒白朗姆酒。", "倒入可乐并轻轻混合。"],
+    "tip": "酒和可乐的体积比为 1∶2。"
+  },
+  {
+    "id": "sex-on-the-beach",
+    "name": "激情海岸",
+    "en": "Sex on the Beach",
+    "author": "IBA",
+    "url": "https://iba-world.com/iba-cocktail/sex-on-the-beach/",
+    "category": "经典酒谱",
+    "mode": "easy",
+    "tried": false,
+    "tags": ["果香"],
+    "sweet": 3,
+    "strength": 2,
+    "items": [
+      { "id": "vodka", "amount": 40, "unit": "ml" },
+      { "id": "peach-schnapps", "product": "桃子利口酒（Peach Schnapps）", "amount": 20, "unit": "ml" },
+      { "id": "fresh-orange", "amount": 40, "unit": "ml" },
+      { "id": "cranberry", "amount": 40, "unit": "ml" }
+    ],
+    "tools": ["冰块", "玻璃杯", "长勺"],
+    "steps": ["在加满冰的高球杯中倒入两种酒。", "再兑入鲜橙汁和蔓越莓汁，以半片橙子装饰。"],
+    "tip": "两种果汁用量相同。"
+  },
+  {
+    "id": "grape-tea",
+    "name": "青提爆柠茶",
+    "en": "Grape Lemon Tea",
+    "author": "下厨房 · 阿狸喝一口",
+    "url": "https://m.xiachufang.com/recipe/107168571/",
+    "category": "无酒精",
+    "mode": "pro",
+    "tried": false,
+    "tags": ["茶香", "果香", "无酒精"],
+    "sweet": 2,
+    "strength": 0,
+    "items": [
+      { "id": "grapes", "perCup": "适量" },
+      { "id": "lemon", "amount": 3, "unit": "片" },
+      { "id": "honey", "amount": 10, "unit": "ml" },
+      { "id": "jasmine", "amount": 200, "unit": "ml" }
+    ],
+    "tools": ["冰块", "捣棒", "摇壶", "玻璃杯"],
+    "steps": ["将青提和柠檬片捣出汁，加入果蜜和冰。", "加入茉莉花茶，盖好摇匀。"],
+    "tip": "原方用料表写茶汤 200 ml，步骤以含冰总量至 500 ml 为准。"
+  },
+  {
+    "id": "pina-duo",
+    "name": "双朗姆椰林",
+    "en": "Double Rum Colada",
+    "author": "下厨房 · 攒钱买哈雷",
+    "url": "https://m.xiachufang.com/recipe/106614719/",
+    "category": "居家调酒",
+    "mode": "pro",
+    "tried": false,
+    "tags": ["果香"],
+    "sweet": 3,
+    "strength": 2,
+    "items": [
+      { "id": "rum", "product": "百加得朗姆酒", "amount": 20, "unit": "ml" },
+      { "id": "malibu", "product": "马利宝椰子朗姆酒", "amount": 20, "unit": "ml" },
+      { "id": "coconut", "amount": 60, "unit": "ml" },
+      { "id": "pineapple", "amount": 60, "unit": "ml" }
+    ],
+    "tools": ["冰块", "摇壶", "玻璃杯"],
+    "steps": ["摇壶加冰，依次倒入两种酒、椰汁和菠萝汁。", "混匀后摇和，倒入另一杯冰块上。"],
+    "tip": "作者反馈浓菠萝汁容易盖过椰香。"
+  },
+  {
+    "id": "margarita",
+    "name": "玛格丽特",
+    "en": "Margarita",
+    "author": "IBA",
+    "url": "https://iba-world.com/iba-cocktail/margarita/",
+    "category": "经典酒谱",
+    "mode": "pro",
+    "tried": false,
+    "tags": ["果香"],
+    "sweet": 1,
+    "strength": 3,
+    "items": [
+      { "id": "tequila", "product": "100%龙舌兰酒", "amount": 50, "unit": "ml" },
+      { "id": "triple", "product": "Triple Sec 橙味利口酒", "amount": 20, "unit": "ml" },
+      { "id": "lime-juice", "alternatives": ["lime"], "amount": 15, "unit": "ml" },
+      { "id": "salt", "optional": true, "perCup": "适量" }
+    ],
+    "tools": ["冰块", "摇壶", "滤网", "鸡尾酒杯"],
+    "steps": ["将酒和鲜青柠汁倒入摇壶。", "加冰摇和，滤入预冷的鸡尾酒杯。"],
+    "tip": "可提前给半圈杯口蘸盐。"
+  },
+  {
+    "id": "absolut-cola",
+    "name": "伏特加可乐",
+    "en": "Vodka Cola",
+    "author": "Absolut",
+    "url": "https://www.absolutdrinks.com/en/drinks/vodka-cola/",
+    "category": "酒厂配方",
+    "mode": "easy",
+    "tried": false,
+    "tags": ["气泡"],
+    "sweet": 3,
+    "strength": 2,
+    "items": [
+      { "id": "vodka", "product": "绝对伏特加", "perCup": "1.5份" },
+      { "id": "cola", "perCup": "4.5份" }
+    ],
+    "tools": ["冰块", "玻璃杯", "长勺"],
+    "steps": ["高球杯加冰，倒入伏特加再加可乐。", "用青柠作装饰即可。"],
+    "tip": "按同一量具取 1.5 份酒、4.5 份可乐，保持 1∶3。"
+  },
+  {
+    "id": "spritz",
+    "name": "阿佩罗气泡酒",
+    "en": "Aperol Spritz",
+    "author": "IBA",
+    "url": "https://iba-world.com/iba-cocktail/spritz/",
+    "category": "经典酒谱",
+    "mode": "easy",
+    "tried": false,
+    "tags": ["气泡"],
+    "sweet": 2,
+    "strength": 2,
+    "items": [
+      { "id": "prosecco", "amount": 90, "unit": "ml" },
+      { "id": "aperol", "amount": 60, "unit": "ml" },
+      { "id": "sparkling", "perCup": "少量" }
+    ],
+    "tools": ["冰块", "玻璃杯", "长勺"],
+    "steps": ["葡萄酒杯装满冰块，加入普罗塞克与阿佩罗。", "点入少量带气苏打水，轻搅后用橙片点缀。"],
+    "tip": "原方苏打水仅注明少量。"
+  },
+  {
+    "id": "daiquiri",
+    "name": "代基里",
+    "en": "Daiquiri",
+    "author": "IBA",
+    "url": "https://iba-world.com/iba-cocktail/daiquiri/",
+    "category": "经典酒谱",
+    "mode": "pro",
+    "tried": false,
+    "tags": ["果香"],
+    "sweet": 1,
+    "strength": 3,
+    "items": [
+      { "id": "white-rum", "product": "古巴白朗姆酒", "amount": 60, "unit": "ml" },
+      { "id": "lime-juice", "alternatives": ["lime"], "amount": 20, "unit": "ml" },
+      { "id": "sugar", "product": "超细砂糖", "amount": 2, "unit": "吧勺" }
+    ],
+    "tools": ["冰块", "摇壶", "吧勺", "滤网", "鸡尾酒杯"],
+    "steps": ["先在摇壶中将糖、酒和青柠汁搅至糖溶解。", "加入冰块摇匀，过滤到预冷的鸡尾酒杯。"],
+    "tip": "原酒谱使用吧勺计量，未换成克数。"
+  },
+  {
+    "id": "malibu-orange",
+    "name": "马利宝橙汁",
+    "en": "Malibu Orange",
+    "author": "Malibu",
+    "url": "https://www.malibudrinks.com/en-ca/drinks/malibu-and-orange-juice/",
+    "category": "酒厂配方",
+    "mode": "easy",
+    "tried": false,
+    "tags": ["果香"],
+    "sweet": 3,
+    "strength": 1,
+    "items": [
+      { "id": "malibu", "product": "马利宝 Original", "amount": 50, "unit": "ml" },
+      { "id": "orange", "amount": 100, "unit": "ml" }
+    ],
+    "tools": ["冰块", "玻璃杯", "长勺"],
+    "steps": ["在装冰的高杯里倒入马利宝。", "加入橙汁，再放橙片点缀。"],
+    "tip": "两种原料按 1∶2 兑制。"
+  },
+  {
+    "id": "miami",
+    "name": "迈阿密海滩",
+    "en": "Miami Beach",
+    "author": "下厨房 · 努力生活的缘缘",
+    "url": "https://m.xiachufang.com/recipe/107498533/",
+    "category": "居家调酒",
+    "mode": "pro",
+    "tried": false,
+    "tags": ["果香", "气泡"],
+    "sweet": 3,
+    "strength": 1,
+    "items": [
+      { "id": "rum", "amount": 30, "unit": "ml" },
+      { "id": "yakult", "amount": 100, "unit": "ml" },
+      { "id": "lemon-c", "perCup": "至八分满" },
+      { "id": "grape-soda", "product": "元气森林葡萄气泡水", "perCup": "补满" }
+    ],
+    "tools": ["冰块", "玻璃杯", "长勺"],
+    "steps": ["在冰杯里混合朗姆酒和养乐多。", "加入柠檬水溶 C 至八分满，最后倒入葡萄气泡水。"],
+    "tip": "记下冰量和杯容量，下次更容易复现。"
+  },
+  {
+    "id": "pina-colada",
+    "name": "椰林飘香",
+    "en": "Piña Colada",
+    "author": "IBA",
+    "url": "https://iba-world.com/iba-cocktail/pina-colada/",
+    "category": "经典酒谱",
+    "mode": "pro",
+    "tried": false,
+    "tags": ["果香"],
+    "sweet": 3,
+    "strength": 2,
+    "items": [
+      { "id": "white-rum", "amount": 50, "unit": "ml" },
+      { "id": "cream", "amount": 30, "unit": "ml" },
+      { "id": "fresh-pineapple", "amount": 50, "unit": "ml" }
+    ],
+    "tools": ["冰块", "搅拌机", "大杯"],
+    "steps": ["把三种原料和冰放入搅拌机。", "打成绵密冰饮，倒入大杯中。"],
+    "tip": "IBA 使用 Coconut Cream，普通椰汁的浓稠度不同。"
+  },
+  {
+    "id": "moscow-mule",
+    "name": "莫斯科骡子",
+    "en": "Moscow Mule",
+    "author": "IBA",
+    "url": "https://iba-world.com/iba-cocktail/moscow-mule/",
+    "category": "经典酒谱",
+    "mode": "pro",
+    "tried": false,
+    "tags": ["果香", "气泡"],
+    "sweet": 2,
+    "strength": 2,
+    "items": [
+      { "id": "vodka", "product": "斯米诺伏特加", "amount": 45, "unit": "ml" },
+      { "id": "ginger-beer", "amount": 120, "unit": "ml" },
+      { "id": "lime-juice", "alternatives": ["lime"], "amount": 10, "unit": "ml" }
+    ],
+    "tools": ["铜杯或岩石杯", "长勺"],
+    "steps": ["杯中先兑伏特加和姜汁啤酒。", "加鲜青柠汁后轻搅，用青柠片装饰。"],
+    "tip": "原方使用 Ginger Beer，和干姜汽水分开匹配。"
   }
 ]

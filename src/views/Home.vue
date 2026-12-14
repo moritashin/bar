@@ -39,25 +39,17 @@ const menuHeading = ref<HTMLElement>()
 const now = ref(Date.now())
 // 换杯按对象引用排除当前配方，保留推荐池中的原始对象。
 const temporary = shallowRef<Recipe>()
-// 固定推荐顺序，尽量错开相邻的基酒与口味。新配方也会进入轮换。
-const rotation = [
-  'peach-oolong',
-  'lime-cola',
-  'lychee-jasmine',
-  'grapefruit',
-  'lime-jasmine',
-  'orange-sunset',
-  'grape-soda',
-  'orange-oolong',
-  'jasmine-tonic',
-  'lemon-tea',
-  'coconut-pineapple',
-  'peach-lime',
-]
-const pool = [...drinks].sort((a, b) => rotation.indexOf(a.id) - rotation.indexOf(b.id))
+const pool = drinks
+const square = ref(false)
+function checkPhoto(event: Event) {
+  const img = event.target as HTMLImageElement
+  square.value = img.naturalWidth === img.naturalHeight
+}
 const featured = computed(() => temporary.value ?? daily(pool, now.value))
 const rows = computed(() =>
-  [...visible.value].sort((a, b) => Number(a.id === 'orange-sunset') - Number(b.id === 'orange-sunset')),
+  [...visible.value].sort(
+    (a, b) => Number(a.id === featured.value?.id) - Number(b.id === featured.value?.id),
+  ),
 )
 let timer: number
 function refresh() {
@@ -90,7 +82,7 @@ function windowToTop() {
 }
 function random() {
   const pick = another(rows.value, undefined)
-  if (pick) router.push(detail(pick.id, state.mode))
+  if (pick) router.push(detail(pick.id))
 }
 </script>
 
@@ -103,20 +95,18 @@ function random() {
       <RouterLink to="/saved" class="icon" aria-label="我的收藏"><Heart /></RouterLink>
     </template>
   </HeaderBar>
-  <section v-if="featured" class="hero" aria-label="今日一杯">
-    <img :src="picture(featured.id)" :alt="featured.name" fetchpriority="high" />
+  <section v-if="featured" class="hero" :class="{ square }" aria-label="今日一杯">
+    <img :src="picture(featured.id)" :alt="featured.name" fetchpriority="high" @load="checkPhoto" />
     <div class="hero-copy">
       <p class="sun"><Sunrise />今日一杯</p>
       <div aria-live="polite">
-        <h1>{{ featured.name }}</h1>
+        <h1 :class="{ long: featured.name.length > 5 }">{{ featured.name }}</h1>
         <i>{{ featured.en }}</i>
-        <p class="mix">{{ shortMix(featured.easy).join(' × ') }}</p>
-        <p class="reason">{{ featured.reason }}</p>
+        <p class="mix">{{ shortMix(featured).slice(0, 3).join(' × ') }}</p>
+        <p class="reason">{{ featured.category }} · {{ featured.author }}</p>
       </div>
       <div class="hero-buttons">
-        <RouterLink class="primary" :to="detail(featured.id, 'easy')"
-          >查看配方 <ArrowRight
-        /></RouterLink>
+        <RouterLink class="primary" :to="detail(featured.id)">查看配方 <ArrowRight /></RouterLink>
         <button v-if="pool.length > 1" @click="temporary = another(pool, featured)">
           <Shuffle />换一杯
         </button>
@@ -129,7 +119,7 @@ function random() {
       <img :src="art('bag')" alt="" />
       <div>
         <h2>我能调什么？</h2>
-        <p>选出手边的材料，匹配配方</p>
+        <p>从 {{ drinks.length }} 款配方中找搭配</p>
       </div>
       <ArrowRight />
     </RouterLink>
@@ -184,7 +174,8 @@ function random() {
         >
         <button v-if="rows.length" @click="resetFilters">清除筛选</button>
       </div>
-      <DrinkGrid v-if="rows.length" :rows="rows" :mode="state.mode" />
+      <p v-if="filtering" class="muted">甜度和酒感为选酒参考，未经试饮。</p>
+      <DrinkGrid v-if="rows.length" :rows="rows" />
       <div class="empty" v-else>
         没有符合条件的配方<button class="primary" @click="resetFilters">清除筛选</button>
       </div>
@@ -197,3 +188,42 @@ function random() {
     </nav>
   </template>
 </template>
+
+<style scoped>
+.hero .long {
+  font-size: clamp(21px, 6.3vw, 44px);
+  max-width: 49vw;
+  text-wrap: balance;
+}
+.hero-copy i {
+  max-width: 49vw;
+}
+@media (min-width: 768px) {
+  .hero .long,
+  .hero-copy i {
+    max-width: 460px;
+  }
+}
+.hero.square img {
+  width: auto;
+  left: auto;
+  right: 0;
+  mask-image: linear-gradient(to right, transparent, #000 46%);
+}
+.hero.square::after {
+  background: linear-gradient(90deg, #fff4df72, transparent 68%);
+}
+@media (max-width: 430px) {
+  .hero.square h1 {
+    max-width: 50vw;
+  }
+  .hero.square .mix {
+    max-width: 48vw;
+  }
+  .hero.square .hero-buttons button {
+    background: rgba(255, 250, 239, 0.78);
+    border-radius: 22px;
+    padding: 0 7px;
+  }
+}
+</style>

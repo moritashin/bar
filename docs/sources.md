@@ -1,70 +1,68 @@
-# 试调本的配方出处
+# Mori Bar · 50 款配方来源
 
-2026-12-14 整理。参考库收录 18 份中文社区做法（含 3 份不加酒的饮品）、6 份国际调酒师协会酒谱和 6 份酒厂配方。每条材料和步骤都是对原资料的简要整理，名称有时按材料重命名。源站可能有年龄提示、登录或真人验证。中文社区中乌龙茶割、金茉莉、黑加仑乌龙、蔓越莓茉莉酒、薄荷柠檬金汤力和螺丝起子使用了可检索的原帖内容，直接打开移动版时出现验证页。
+2026-12-14 整理。由原 30 份参考配方和新增 20 份组成。按不同材料与配比计数，多个独立配方可以来自同一篇合集，共 46 个主来源网址。每款的完整用量和步骤见[配方数据](../src/data/recipes.json)。
 
-## 怎么看核对结果
+- 24 份来自下厨房公开食谱，16 份来自 IBA，10 份来自酒厂。少数中文原帖来自可检索的原帖正文，移动端回访可能需要登录或真人验证。酒厂网站可能要求年龄确认。
+- 用量沿用原文的重量、体积、份数或杯中位置。橙汁可乐伏特加把两杯原量等分为一杯。尊美醇姜汁青柠采用品牌页公制表，其他表述差异已在页面标注。品牌名称保留在详情，按材料品类匹配不代表不同品牌口味相同。
+- 配方名有中文简写和译名，步骤为中文整理。难度、甜度和酒感属站内筛选提示，配图为示意，均不构成试调证据。用户个人评分按配方编号独立记录。
+- 旧酒单已撤下。旧 30 份参考的作者与链接均沿用，螺丝起子另有 [B 站比例对照](https://www.bilibili.com/video/BV1te411V7P5/)。
 
-站内原有 12 杯和 4 份高手版均为 Mori Bar 拟定的草案。以下对照是在网站发布后查找的参考资料，不能证明原有配比经过验证。仅同名、同酒基或风味相近，不算同一份配方。实际记录以页面保存时的版本、用量和试喝者的笔记为准。评定存在个人浏览器，除非本人提供备份，否则维护者看不到结果。
+## 原有的 30 款
 
-| 站内配方 | 对照来源和待核实区别 |
-| --- | --- |
-| 落日橘海 | [加州之恋 · 下厨房 · 努力生活的缘缘](https://m.xiachufang.com/recipe/107498533/) 也用橙汁和气泡水，作者按杯补满，未给出站内的 60 ml。 |
-| 白桃乌龙 | [白桃气泡冷泡茶 · 下厨房 · 若若卡](https://m.xiachufang.com/recipe/104709065/) 是无酒精冷泡法。不能据此认定站内 1∶2∶3 金酒版或果泥版已验证。 |
-| 茉莉金汤力 | [经典金汤力 · Bombay Sapphire](https://www.bombaysapphire.com/gin-cocktails/bombay-sapphire-and-tonic/23153/) 未加茶。[金茉莉 · 下厨房 · 业余调酒喵](https://m.xiachufang.com/recipe/107069728/) 用茉莉乌龙茶、糖浆和柠檬汁，无汤力水。 |
-| 青柠可乐 | [自由古巴 · IBA](https://iba-world.com/iba-cocktail/cuba-libre/) 用白朗姆酒 50 ml 和鲜青柠汁 10 ml。[白朗姆可乐 · BACARDÍ](https://www.bacardi.com/uk/en/rum-cocktails/bacardi-and-cola/) 只列两种液体。站内 30 ml 酒和四分之一个青柠另测。 |
-| 荔枝茉莉 | [荔枝茉莉冰茶 · 下厨房 · 菜厨风哥](https://m.xiachufang.com/recipe/107567230/) 用鲜果和茶，不加酒。站内果汁与伏特加的版本须独立评定。 |
-| 西柚微风 | [养乐多西柚汤力 · 下厨房 · 鸡尾酒单](https://m.xiachufang.com/recipe/105820037/) 另加乳酸饮品和汤力水。仅作西柚风味对照。 |
-| 椰香菠萝 | [椰林飘香 · IBA](https://iba-world.com/iba-cocktail/pina-colada/) 用浓椰浆。[椰林飘香 · 果汁版 · 下厨房 · Monica51](https://m.xiachufang.com/recipe/104631268/) 区别了果汁法和鲜果法。[双朗姆椰林 · 下厨房 · 攒钱买哈雷](https://m.xiachufang.com/recipe/106614719/) 则用了两种酒，作者反馈浓果汁会盖过椰香。 |
-| 柠檬冰茶 | [贤惠阿甘的红茶版](https://m.xiachufang.com/recipe/100270867/) 材料与步骤的甜味来源不一致，未收为定量参考。站内成品冰红茶版仍待测。 |
-| 葡萄气泡 | [葡萄柠檬气泡水 · 下厨房 · _蟹黄小笼包_](https://m.xiachufang.com/recipe/106653415/) 不含伏特加。站内版另有酒和不同果汁比例。 |
-| 橙香乌龙 | [夏莯琳的橙茶](https://m.xiachufang.com/recipe/107395469/) 使用茉莉花茶，含糖浆可调，不能验证乌龙茶版。 |
-| 青柠茉莉 | [荔枝茉莉冰茶 · 下厨房 · 菜厨风哥](https://m.xiachufang.com/recipe/107567230/) 用茉莉花茶及可选青柠，另加鲜果和糖浆。站内的气泡比例仍无同方证据。 |
-| 白桃青柠 | [白桃气泡冷泡茶 · 下厨房 · 若若卡](https://m.xiachufang.com/recipe/104709065/) 使用的是白桃味苏打水。含糖白桃汽水的甜度和加青柠的量要另测。 |
+| 配方 | 来源 | 做法分类 |
+| --- | --- | --- |
+| [白桃气泡冷泡茶](https://moritashin.github.io/bar/#/recipe/cold-peach) | [下厨房 · 若若卡](https://m.xiachufang.com/recipe/104709065/) | 高手 |
+| [加州之恋](https://moritashin.github.io/bar/#/recipe/california) | [下厨房 · 努力生活的缘缘](https://m.xiachufang.com/recipe/107498533/) | 懒人 |
+| [经典金汤力](https://moritashin.github.io/bar/#/recipe/bombay-tonic) | [Bombay Sapphire](https://www.bombaysapphire.com/gin-cocktails/bombay-sapphire-and-tonic/23153/) | 懒人 |
+| [桃汁乳酸伏特加](https://moritashin.github.io/bar/#/recipe/peach-yakult) | [下厨房 · 努力生活的缘缘](https://m.xiachufang.com/recipe/107498533/) | 懒人 |
+| [自由古巴](https://moritashin.github.io/bar/#/recipe/cuba-libre) | [IBA](https://iba-world.com/iba-cocktail/cuba-libre/) | 懒人 |
+| [荔枝茉莉冰茶](https://moritashin.github.io/bar/#/recipe/lychee-ice) | [下厨房 · 菜厨风哥](https://m.xiachufang.com/recipe/107567230/) | 高手 |
+| [螺丝起子](https://moritashin.github.io/bar/#/recipe/screwdriver) | [下厨房 · Sara7988](https://m.xiachufang.com/recipe/106975274/) | 高手 |
+| [金茉莉](https://moritashin.github.io/bar/#/recipe/gin-jasmine) | [下厨房 · 业余调酒喵](https://m.xiachufang.com/recipe/107069728/) | 高手 |
+| [海风](https://moritashin.github.io/bar/#/recipe/sea-breeze) | [IBA](https://iba-world.com/iba-cocktail/sea-breeze/) | 懒人 |
+| [椰子水朗姆酸](https://moritashin.github.io/bar/#/recipe/white-moon) | [下厨房 · 努力生活的缘缘](https://m.xiachufang.com/recipe/107498533/) | 高手 |
+| [葡萄柠檬气泡水](https://moritashin.github.io/bar/#/recipe/grape-fizz) | [下厨房 · \\_蟹黄小笼包\\_](https://m.xiachufang.com/recipe/106653415/) | 懒人 |
+| [香料朗姆菠萝](https://moritashin.github.io/bar/#/recipe/spiced-pineapple) | [BACARDÍ](https://www.bacardi.com/uk/en/rum-cocktails/spiced-rum-and-pineapple/) | 懒人 |
+| [含羞草](https://moritashin.github.io/bar/#/recipe/mimosa) | [IBA](https://iba-world.com/iba-cocktail/mimosa/) | 高手 |
+| [黑加仑乌龙](https://moritashin.github.io/bar/#/recipe/blackcurrant) | [下厨房 · 鸡尾酒单](https://m.xiachufang.com/recipe/105829175/) | 懒人 |
+| [椰林飘香 · 果汁版](https://moritashin.github.io/bar/#/recipe/pina-light) | [下厨房 · Monica51](https://m.xiachufang.com/recipe/104631268/) | 高手 |
+| [乌龙茶割](https://moritashin.github.io/bar/#/recipe/tea-sake) | [下厨房 · 狂飲](https://m.xiachufang.com/recipe/104283972/) | 懒人 |
+| [龙舌兰日出](https://moritashin.github.io/bar/#/recipe/tequila-sunrise) | [IBA](https://iba-world.com/iba-cocktail/tequila-sunrise/) | 高手 |
+| [椰味朗姆菠萝](https://moritashin.github.io/bar/#/recipe/coco-pineapple) | [BACARDÍ](https://www.bacardi.com/uk/en/rum-cocktails/coconut-and-pineapple/) | 懒人 |
+| [薄荷柠檬金汤力](https://moritashin.github.io/bar/#/recipe/mint-tonic) | [下厨房 · 新华路一枝花](https://m.xiachufang.com/recipe/104604802/) | 懒人 |
+| [养乐多西柚汤力](https://moritashin.github.io/bar/#/recipe/grapefruit-yakult) | [下厨房 · 鸡尾酒单](https://m.xiachufang.com/recipe/105820037/) | 高手 |
+| [雪碧薄荷朗姆](https://moritashin.github.io/bar/#/recipe/sprite-mint) | [下厨房 · 陈小朵的小饭桌](https://m.xiachufang.com/recipe/104718022/) | 懒人 |
+| [伏特加蔓越莓](https://moritashin.github.io/bar/#/recipe/absolut-cran) | [Absolut](https://www.absolutdrinks.com/en/drinks/vodka-cranberry/) | 懒人 |
+| [蔓越莓茉莉酒](https://moritashin.github.io/bar/#/recipe/cran-jasmine) | [下厨房 · 上海 海静子](https://m.xiachufang.com/recipe/105941043/) | 高手 |
+| [奇奇](https://moritashin.github.io/bar/#/recipe/chi-chi) | [下厨房 · 吊带酒鬼](https://m.xiachufang.com/recipe/104722533/) | 高手 |
+| [白朗姆可乐](https://moritashin.github.io/bar/#/recipe/bacardi-cola) | [BACARDÍ](https://www.bacardi.com/uk/en/rum-cocktails/bacardi-and-cola/) | 懒人 |
+| [双朗姆椰林](https://moritashin.github.io/bar/#/recipe/pina-duo) | [下厨房 · 攒钱买哈雷](https://m.xiachufang.com/recipe/106614719/) | 高手 |
+| [伏特加可乐](https://moritashin.github.io/bar/#/recipe/absolut-cola) | [Absolut](https://www.absolutdrinks.com/en/drinks/vodka-cola/) | 懒人 |
+| [迈阿密海滩](https://moritashin.github.io/bar/#/recipe/miami) | [下厨房 · 努力生活的缘缘](https://m.xiachufang.com/recipe/107498533/) | 高手 |
+| [椰林飘香](https://moritashin.github.io/bar/#/recipe/pina-colada) | [IBA](https://iba-world.com/iba-cocktail/pina-colada/) | 高手 |
+| [莫斯科骡子](https://moritashin.github.io/bar/#/recipe/moscow-mule) | [IBA](https://iba-world.com/iba-cocktail/moscow-mule/) | 高手 |
 
-另有可比的量法。[螺丝起子 · 下厨房 · Sara7988](https://m.xiachufang.com/recipe/106975274/) 和 [B 站 · 没有感情的制冰机](https://www.bilibili.com/video/BV1te411V7P5/) 都给出伏特加与橙汁 1∶2。仅比例一致，装饰与操作细节以各自来源为准。
+## 本次新增的 20 款
 
-## 参考清单
-
-所有原文的「补满」「半个」「一瓶」等近似用量都不自动折算成毫升。建议把实际杯容量、冰量、商品名和本次改动填入「实际用料」。部分相近链接只按共同材料关联。未获得完整材料表或作者归属的社交平台片段不作为精确配方依据。
-
-### 居家调酒
-
-- [乌龙茶割 · 下厨房 · 狂飲](https://m.xiachufang.com/recipe/104283972/)
-- [金茉莉 · 下厨房 · 业余调酒喵](https://m.xiachufang.com/recipe/107069728/)
-- [黑加仑乌龙 · 下厨房 · 鸡尾酒单](https://m.xiachufang.com/recipe/105829175/)
-- [蔓越莓茉莉酒 · 下厨房 · 上海 海静子](https://m.xiachufang.com/recipe/105941043/)
-- [加州之恋 · 下厨房 · 努力生活的缘缘](https://m.xiachufang.com/recipe/107498533/)
-- [桃汁乳酸伏特加 · 下厨房 · 努力生活的缘缘](https://m.xiachufang.com/recipe/107498533/)
-- [迈阿密海滩 · 下厨房 · 努力生活的缘缘](https://m.xiachufang.com/recipe/107498533/)
-- [椰子水朗姆酸 · 下厨房 · 努力生活的缘缘](https://m.xiachufang.com/recipe/107498533/)
-- [雪碧薄荷朗姆 · 下厨房 · 陈小朵的小饭桌](https://m.xiachufang.com/recipe/104718022/)
-- [养乐多西柚汤力 · 下厨房 · 鸡尾酒单](https://m.xiachufang.com/recipe/105820037/)
-- [螺丝起子 · 下厨房 · Sara7988](https://m.xiachufang.com/recipe/106975274/)
-- [薄荷柠檬金汤力 · 下厨房 · 新华路一枝花](https://m.xiachufang.com/recipe/104604802/)
-- [奇奇 · 下厨房 · 吊带酒鬼](https://m.xiachufang.com/recipe/104722533/)
-- [椰林飘香 · 果汁版 · 下厨房 · Monica51](https://m.xiachufang.com/recipe/104631268/)
-- [双朗姆椰林 · 下厨房 · 攒钱买哈雷](https://m.xiachufang.com/recipe/106614719/)
-
-### 无酒精
-
-- [白桃气泡冷泡茶 · 下厨房 · 若若卡](https://m.xiachufang.com/recipe/104709065/)
-- [葡萄柠檬气泡水 · 下厨房 · _蟹黄小笼包_](https://m.xiachufang.com/recipe/106653415/)
-- [荔枝茉莉冰茶 · 下厨房 · 菜厨风哥](https://m.xiachufang.com/recipe/107567230/)
-
-### 经典酒谱
-
-- [自由古巴 · IBA](https://iba-world.com/iba-cocktail/cuba-libre/)
-- [椰林飘香 · IBA](https://iba-world.com/iba-cocktail/pina-colada/)
-- [含羞草 · IBA](https://iba-world.com/iba-cocktail/mimosa/)
-- [龙舌兰日出 · IBA](https://iba-world.com/iba-cocktail/tequila-sunrise/)
-- [海风 · IBA](https://iba-world.com/iba-cocktail/sea-breeze/)
-- [莫斯科骡子 · IBA](https://iba-world.com/iba-cocktail/moscow-mule/)
-
-### 酒厂配方
-
-- [白朗姆可乐 · BACARDÍ](https://www.bacardi.com/uk/en/rum-cocktails/bacardi-and-cola/)
-- [香料朗姆菠萝 · BACARDÍ](https://www.bacardi.com/uk/en/rum-cocktails/spiced-rum-and-pineapple/)
-- [椰味朗姆菠萝 · BACARDÍ](https://www.bacardi.com/uk/en/rum-cocktails/coconut-and-pineapple/)
-- [经典金汤力 · Bombay Sapphire](https://www.bombaysapphire.com/gin-cocktails/bombay-sapphire-and-tonic/23153/)
-- [伏特加可乐 · Absolut](https://www.absolutdrinks.com/en/drinks/vodka-cola/)
-- [伏特加蔓越莓 · Absolut](https://www.absolutdrinks.com/en/drinks/vodka-cranberry/)
+| 配方 | 来源 | 做法分类 |
+| --- | --- | --- |
+| [暗黑风暴](https://moritashin.github.io/bar/#/recipe/dark-n-stormy) | [IBA](https://iba-world.com/iba-cocktail/dark-n-stormy/) | 高手 |
+| [养乐多茉莉绿](https://moritashin.github.io/bar/#/recipe/yakult-tea) | [下厨房 · 小阿颂](https://m.xiachufang.com/recipe/106530232/) | 懒人 |
+| [角瓶嗨棒](https://moritashin.github.io/bar/#/recipe/kaku) | [三得利](https://www.suntory.co.jp/customer/faq/007355.html) | 懒人 |
+| [大都会](https://moritashin.github.io/bar/#/recipe/cosmopolitan) | [IBA](https://iba-world.com/iba-cocktail/cosmopolitan/) | 高手 |
+| [橙汁可乐伏特加](https://moritashin.github.io/bar/#/recipe/orange-cola) | [下厨房 · Hellim](https://m.xiachufang.com/recipe/106422727/) | 懒人 |
+| [椰子水冰美式](https://moritashin.github.io/bar/#/recipe/coconut-coffee) | [下厨房 · 一羁红尘](https://m.xiachufang.com/recipe/107593120/) | 懒人 |
+| [帕洛玛](https://moritashin.github.io/bar/#/recipe/paloma) | [IBA](https://iba-world.com/iba-cocktail/paloma/) | 懒人 |
+| [伏特加汤力](https://moritashin.github.io/bar/#/recipe/vodka-tonic) | [Absolut](https://www.absolutdrinks.com/en/drinks/vodka-tonic/) | 懒人 |
+| [橙 C 冰茶](https://moritashin.github.io/bar/#/recipe/orange-tea) | [下厨房 · 夏莯琳](https://m.xiachufang.com/recipe/107395469/) | 懒人 |
+| [莫吉托](https://moritashin.github.io/bar/#/recipe/mojito) | [IBA](https://iba-world.com/iba-cocktail/mojito/) | 高手 |
+| [尊美醇姜汁青柠](https://moritashin.github.io/bar/#/recipe/jameson) | [Jameson](https://www.jamesonwhiskey.com/en-us/cocktail-recipes/jameson-ginger-lime/) | 懒人 |
+| [金菲士](https://moritashin.github.io/bar/#/recipe/gin-fizz) | [IBA](https://iba-world.com/iba-cocktail/gin-fizz/) | 高手 |
+| [初恋](https://moritashin.github.io/bar/#/recipe/first-love) | [下厨房 · 努力生活的缘缘](https://m.xiachufang.com/recipe/107498533/) | 懒人 |
+| [贝利尼](https://moritashin.github.io/bar/#/recipe/bellini) | [IBA](https://iba-world.com/iba-cocktail/bellini/) | 高手 |
+| [激情海岸](https://moritashin.github.io/bar/#/recipe/sex-on-the-beach) | [IBA](https://iba-world.com/iba-cocktail/sex-on-the-beach/) | 懒人 |
+| [青提爆柠茶](https://moritashin.github.io/bar/#/recipe/grape-tea) | [下厨房 · 阿狸喝一口](https://m.xiachufang.com/recipe/107168571/) | 高手 |
+| [玛格丽特](https://moritashin.github.io/bar/#/recipe/margarita) | [IBA](https://iba-world.com/iba-cocktail/margarita/) | 高手 |
+| [阿佩罗气泡酒](https://moritashin.github.io/bar/#/recipe/spritz) | [IBA](https://iba-world.com/iba-cocktail/spritz/) | 懒人 |
+| [代基里](https://moritashin.github.io/bar/#/recipe/daiquiri) | [IBA](https://iba-world.com/iba-cocktail/daiquiri/) | 高手 |
+| [马利宝橙汁](https://moritashin.github.io/bar/#/recipe/malibu-orange) | [Malibu](https://www.malibudrinks.com/en-ca/drinks/malibu-and-orange-juice/) | 懒人 |

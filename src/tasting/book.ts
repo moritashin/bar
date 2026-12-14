@@ -153,5 +153,5 @@ export function importBook(text: string) {
   return added
 }
 export const variant = (key: string) =>
-  key.endsWith(':ref') ? '参考配方' : key.endsWith(':pro') ? '高手模式' : '懒人模式'
+  key.endsWith(':ref') ? '来源配方' : key.endsWith(':pro') ? '已下架 · 高手版' : '已下架 · 懒人版'
 export const localWarning = '仅保留在本页，刷新前请导出备份。'

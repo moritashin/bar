@@ -1,21 +1,20 @@
-import { expect, it } from 'vitest'
+import { it, expect } from 'vitest'
+import data from '../src/data/recipes.json'
 import type { Recipe } from '../src/menu/model'
 import { portion } from '../src/menu/portion'
-import data from '../src/data/recipes.json'
-
-const recipes = data as Recipe[]
-it('从单杯原值换算，边界及反复切换不会叠乘', () => {
-  const peach = recipes.find((r) => r.id === 'peach-oolong')!
-  const before = JSON.stringify(peach)
-  expect(portion(peach, 'easy', 2).items.map((item) => item.amount)).toEqual([60, 120, 180])
-  expect(portion(peach, 'pro', 2).items.find((i) => i.id === 'syrup')?.amount).toBe(10)
-  expect(portion(peach, 'easy', Infinity).count).toBe(1)
-  expect(portion(peach, 'easy', -1).count).toBe(1)
-  expect(portion(peach, 'easy', 7).count).toBe(6)
-  expect(JSON.stringify(peach)).toBe(before)
+const scale = (id: string, n: number) =>
+  portion(
+    (data as Recipe[]).find((r) => r.id === id)!,
+    n,
+  ).items.map((i) => i.quantity)
+it('数值按杯数计算，补满、范围、估值与比例保留原量法', () => {
+  expect(scale('california', 2)).toEqual(['90 ml', '240 ml', '每杯 补满'])
+  expect(scale('cold-peach', 2)).toEqual(['2 瓶', '10–20 g'])
+  expect(scale('orange-cola', 2)).toEqual(['50 ml', '约 500 ml', '约 300 ml'])
+  expect(scale('vodka-tonic', 2)).toEqual(['每杯 1份', '每杯 2 或 3 份'])
+  expect(scale('cran-jasmine', 1)).toEqual(['10 g', '10 朵', '30 g', '100 g'])
 })
-it('不存在的做法回落到懒人版', () => {
-  const row = recipes.find((r) => !r.pro)!
-  expect(portion(row, 'pro', 1).mode).toBe('easy')
-  expect(portion(row, 'invalid', 2).mode).toBe('easy')
+it('不累乘且限制一到六杯', () => {
+  expect(scale('screwdriver', 7)[0]).toBe('270 ml')
+  for (const n of [NaN, -1, 1, Infinity]) expect(scale('screwdriver', n)).toEqual(['45 ml', '90 ml'])
 })

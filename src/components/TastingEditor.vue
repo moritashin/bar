@@ -79,8 +79,7 @@ function save() {
     <form v-if="form" @submit.prevent="save">
       <div class="row">
         <span class="subtitle"
-          >{{ original ? '编辑评定' : '记录试调' }} · {{ variant(form.key) }} ·
-          {{ form.key.endsWith(':ref') ? '原方用量' : form.cups + ' 杯' }}</span
+          >{{ original ? '编辑评定' : '记录试调' }} · {{ variant(form.key) }} · {{ form.cups }} 杯</span
         >
         <button type="button" class="icon" aria-label="关闭评定" @click="close"><X /></button>
       </div>

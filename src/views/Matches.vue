@@ -31,11 +31,10 @@ function groupTitle(count: number) {
   if (count === 1) return '只差一种'
   return '还差 ' + count + ' 种'
 }
-const alternative = computed(() => {
-  const mode = state.mode === 'easy' ? 'pro' : 'easy'
-  const count = match(drinks, mode, state.owned).length
-  return { mode, count, name: mode === 'easy' ? '懒人模式' : '高手模式' } as const
-})
+const total = computed(() =>
+  Array.from(results.value.groups.values()).reduce((n, rows) => n + rows.length, 0),
+)
+const alternative = computed(() => match(drinks, 'all', state.owned).length)
 </script>
 
 <template>
@@ -49,14 +48,15 @@ const alternative = computed(() => {
     <button @click="edit"><Pencil :size="16" aria-hidden="true" />修改材料</button>
   </div>
   <ModeSwitch v-model="state.mode" />
+  <p v-if="total" class="muted" style="margin-top: 12px">找到 {{ total }} 款搭配，按缺料从少到多排列</p>
   <section v-for="[count, rows] in results.groups" :key="count" :aria-label="groupTitle(count)">
     <h2>{{ groupTitle(count) }}</h2>
-    <DrinkGrid :rows="rows" :mode="state.mode" :missing="results.missing" />
+    <DrinkGrid :rows="rows" :missing="results.missing" />
   </section>
   <div v-if="!results.groups.size" class="empty">
     {{ state.owned.length ? '当前模式没有用到这些材料的配方' : '还没有选择材料' }}
-    <button v-if="alternative.count" class="primary" @click="state.mode = alternative.mode">
-      查看{{ alternative.name }}的 {{ alternative.count }} 款配方
+    <button v-if="alternative" class="primary" @click="state.mode = 'all'">
+      查看全部 {{ alternative }} 款搭配
     </button>
     <RouterLink v-else class="primary" to="/" @click="resetFilters">看全部</RouterLink>
   </div>

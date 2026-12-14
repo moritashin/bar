@@ -8,7 +8,7 @@ const rows = computed(() => state.saved.map((id) => byId.get(id)!))
 <template>
   <HeaderBar />
   <h1 class="page-title">我的收藏</h1>
-  <DrinkGrid v-if="rows.length" :rows="rows" mode="easy" />
+  <DrinkGrid v-if="rows.length" :rows="rows" />
   <div class="empty" v-else>
     还没有收藏的配方<RouterLink class="primary" to="/">返回酒单</RouterLink>
   </div>

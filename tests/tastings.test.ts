@@ -1,6 +1,5 @@
 import { expect, it } from 'vitest'
 import { decode, encode, merge, type Entry } from '../src/tasting/book'
-import refs from '../src/data/references.json'
 import recipes from '../src/data/recipes.json'
 
 const entry: Entry = {
@@ -38,12 +37,8 @@ it('备份格式错误、分数或杯数越界时整批拒绝', () => {
   ])
     expect(() => decode(bad)).toThrow()
 })
-it('参考配方与站内试调状态分开管理', () => {
-  expect(new Set(refs.map((r) => r.id)).size).toBe(refs.length)
-  expect(refs.length).toBeGreaterThanOrEqual(30)
-  for (const r of refs) {
-    expect(new URL(r.url).protocol).toBe('https:')
-    expect(r.author && r.mix && r.how).toBeTruthy()
-    expect(recipes.some((item) => item.id === r.related)).toBe(true)
-  }
+it('来源配方沿用旧编号，备份与下架做法可以一起恢复', () => {
+  const original = { ...entry, id: 'ref-1', key: 'tea-sake:ref', name: '乌龙茶割' }
+  expect(recipes.some((r) => r.id + ':ref' === original.key)).toBe(true)
+  expect(decode(encode([entry, original]))).toEqual([entry, original])
 })

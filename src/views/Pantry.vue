@@ -2,24 +2,20 @@
 import { computed, ref } from 'vue'
 import { ArrowRight, Check, Search, X } from '@lucide/vue'
 import HeaderBar from '../components/HeaderBar.vue'
-import { art, artByGroup, drinks, materials, resetFilters, state } from '../session'
+import { art, groupArt, drinks, materials, resetFilters, state } from '../session'
 import type { Ingredient } from '../menu/model'
 
-// 两种做法共用一份库存，只列出可见菜单里真正需要的材料。
+import { accepts, searchable } from '../menu/ingredients'
 const required = new Set(
-  drinks.flatMap((r) =>
-    [r.easy, r.pro].flatMap(
-      (method) => method?.items.filter((item) => !item.optional).map((item) => item.id) ?? [],
-    ),
-  ),
+  drinks.flatMap((r) => r.items.filter((i) => !i.optional && !i.extra).flatMap(accepts)),
 )
-const options = [...materials.values()].filter((item) => required.has(item.id))
+const options = [...materials.values()].filter((i) => required.has(i.id))
 const query = ref('')
 const groups = computed(() => {
   const key = query.value.trim().toLowerCase()
   const result = new Map<string, Ingredient[]>()
   for (const item of options) {
-    if (!item.name.toLowerCase().includes(key)) continue
+    if (!searchable(item.id).includes(key)) continue
     if (!result.has(item.group)) result.set(item.group, [])
     result.get(item.group)!.push(item)
   }
@@ -55,7 +51,7 @@ function clear() {
           <path d="M12 26a12 12 0 0 1 24 0M24 2v7M9 7l5 5M39 7l-5 5M2 18l6 2M46 18l-6 2" />
         </svg>
         <h1>我能调什么？</h1>
-        <p>选出手边的材料，匹配配方</p>
+        <p>选一种材料也能找搭配</p>
       </div>
       <img :src="art('bag')" alt="" />
     </div>
@@ -72,9 +68,19 @@ function clear() {
         <X :size="18" />
       </button>
     </div>
+    <div v-if="state.owned.length" class="picked" aria-label="已选材料">
+      <button
+        v-for="id in state.owned"
+        :key="id"
+        :aria-label="'移除' + materials.get(id)?.name"
+        @click="toggle(id)"
+      >
+        {{ materials.get(id)?.name }} <X :size="14" />
+      </button>
+    </div>
     <div class="categories">
       <section v-for="[name, items] in groups" :key="name" class="category" :aria-label="name">
-        <img v-if="artByGroup[name]" :src="art(artByGroup[name])" alt="" />
+        <img :src="art(groupArt(name))" alt="" />
         <div class="choices">
           <h2>{{ name }}</h2>
           <div class="chips">
@@ -118,7 +124,7 @@ function clear() {
           <use href="#ice" transform="translate(29 5) rotate(7 44 19)" />
         </g>
       </svg>
-      <span>冰块和装饰不计入缺料</span>
+      <span>冰块、用水和装饰不计入缺料</span>
     </aside>
     <div class="selection row">
       <strong aria-live="polite" aria-atomic="true">已选 {{ state.owned.length }} 种</strong>
@@ -293,6 +299,51 @@ h2 {
   .selection {
     margin-inline: 0;
     padding-inline: 0;
+  }
+}
+.picked {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 10px 0;
+}
+.picked button {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  min-height: 34px;
+  background: var(--sage);
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 14px;
+}
+@media (max-width: 640px) {
+  .category {
+    display: block;
+    position: relative;
+  }
+  .category img {
+    width: 40px;
+    height: 40px;
+    position: absolute;
+    top: 12px;
+  }
+  .choices {
+    border: 0;
+    padding: 0;
+  }
+  .choices h2 {
+    margin: 0 0 16px 48px;
+  }
+  .chips .chip {
+    font-size: 14px;
+    padding-inline: 12px;
+  }
+  .chip[aria-pressed='true'] {
+    padding-inline: 5px;
+  }
+  .tip span {
+    font-size: 14px;
   }
 }
 </style>

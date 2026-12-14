@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { computed, ref, watch } from 'vue'
 import { useRoute, useRouter } from 'vue-router'
-import { NotebookPen, Download, Upload, Star, ExternalLink, ChevronDown, Search } from '@lucide/vue'
+import { NotebookPen, Download, Upload, Star, ChevronDown, Search } from '@lucide/vue'
 import HeaderBar from '../components/HeaderBar.vue'
 import TastingEditor from '../components/TastingEditor.vue'
 import {
@@ -14,8 +14,8 @@ import {
   localWarning,
   type Entry,
 } from '../tasting/book'
-import { menuSamples, sourceSamples, sources, sampleRoute, relatedTo } from '../tasting/options'
-import { notify, picture, byId } from '../session'
+import { menuSamples, sources, sampleRoute } from '../tasting/options'
+import { notify, picture } from '../session'
 
 const route = useRoute()
 const router = useRouter()
@@ -24,17 +24,13 @@ const fileInput = ref<HTMLInputElement>()
 const removing = ref('')
 const search = ref('')
 const feedback = ref('')
-const tab = computed(() =>
-  route.query.tab === 'sources' ? 'sources' : route.query.tab === 'menu' ? 'menu' : 'log',
-)
-const related = computed(() => (tab.value === 'sources' ? route.query.related : undefined))
+const tab = computed(() => (['menu', 'sources'].includes(String(route.query.tab)) ? 'menu' : 'log'))
 const menuCount = computed(
   () => menuSamples.filter((sample) => entries.value.some((e) => e.key === sample.key)).length,
 )
 const tabs = computed(() => [
   { id: 'log', text: '评定记录', count: entries.value.length },
-  { id: 'menu', text: '站内做法', count: menuSamples.length },
-  { id: 'sources', text: '参考配方', count: sourceSamples.length },
+  { id: 'menu', text: '全部配方', count: menuSamples.length },
 ])
 function change(id: string) {
   search.value = ''
@@ -55,12 +51,7 @@ function find(...terms: string[]) {
 const trials = computed(() =>
   entries.value.filter((e) => find(e.name, e.mix, e.actual, e.notes, variant(e.key), e.decision)),
 )
-const menu = computed(() => menuSamples.filter((s) => find(s.name, s.mix, variant(s.key))))
-const references = computed(() => {
-  const id = related.value
-  const rows = typeof id === 'string' && byId.has(id) ? relatedTo(id) : sourceSamples
-  return rows.filter((s) => find(s.name, s.author, s.category, s.mix))
-})
+const menu = computed(() => menuSamples.filter((s) => find(s.name, s.mix, s.author, s.category)))
 const last = (key: string) => entries.value.find((e) => e.key === key)
 
 function exportFile() {
@@ -105,7 +96,7 @@ function discard(entry: Entry) {
     <section class="intro">
       <div>
         <h1>我的试调本</h1>
-        <p>站内做法已评 {{ menuCount }} / {{ menuSamples.length }} · 共 {{ entries.length }} 次试调</p>
+        <p>酒单已评 {{ menuCount }} / {{ menuSamples.length }} · 共 {{ entries.length }} 次试调</p>
       </div>
       <NotebookPen :size="48" aria-hidden="true" />
     </section>
@@ -147,7 +138,7 @@ function discard(entry: Entry) {
         <p class="muted">
           {{ variant(e.key) }} ·
           {{ new Date(e.created).toLocaleString('zh-CN', { dateStyle: 'medium', timeStyle: 'short' }) }}
-          · {{ e.key.endsWith(':ref') ? '原方用量' : e.cups + ' 杯' }}
+          · {{ e.cups }} 杯
         </p>
         <p class="tags" v-if="e.sweet || e.acid || e.body || e.decision">
           <span v-if="e.sweet">甜度 · {{ e.sweet }}</span
@@ -187,61 +178,24 @@ function discard(entry: Entry) {
         </div>
       </article>
     </template>
-    <template v-else-if="tab === 'menu'">
-      <p class="muted">站内用量由 Mori Bar 拟定。懒人版和高手版分别评分，分数只代表你的体验。</p>
+    <template v-else>
+      <p class="muted">点开配方可看原文和步骤。每次评定只保存在此浏览器中。</p>
       <article class="pick" v-for="s in menu" :key="s.key">
         <RouterLink :to="sampleRoute(s.key)!" class="open"
-          ><img :src="picture(s.key.split(':')[0])" alt="" />
+          ><img loading="lazy" :src="picture(s.id)" alt="" />
           <div>
             <h3>{{ s.name }}</h3>
             <span class="muted"
-              >{{ variant(s.key)
-              }}<template v-if="last(s.key)"> · {{ last(s.key)?.score }}/5</template></span
+              >{{ s.author }}<template v-if="last(s.key)"> · {{ last(s.key)?.score }}/5</template></span
             >
           </div></RouterLink
         >
-        <button class="again" :aria-label="'评定' + s.name + variant(s.key)" @click="editor?.open(s)">
-          评定
-        </button>
+        <button class="again" :aria-label="'评定' + s.name" @click="editor?.open(s)">评定</button>
       </article>
-    </template>
-    <template v-else>
-      <p class="muted">
-        根据公开资料整理，核对日期
-        2026-12-14。保留原文的范围与「补满」等量法。参考配方与站内做法分开评定。
-      </p>
-      <button v-if="related" @click="change('sources')">查看全部参考配方 →</button>
-      <details v-for="s in references" :key="s.key" class="source">
-        <summary>
-          <div>
-            <h3>{{ s.name }}</h3>
-            <span class="muted"
-              >{{ s.category }} · {{ s.author
-              }}<template v-if="last(s.key)"> · {{ last(s.key)?.score }}/5</template></span
-            >
-          </div>
-          <ChevronDown />
-        </summary>
-        <p>{{ s.mix }}</p>
-        <p>{{ s.how }}</p>
-        <div class="row">
-          <a :href="s.url" target="_blank" rel="noopener noreferrer"
-            >{{ s.author }} <ExternalLink :size="16"
-          /></a>
-          <a v-if="s.also" :href="s.also" target="_blank" rel="noopener noreferrer"
-            >另见 B 站 <ExternalLink :size="16"
-          /></a>
-          <button class="primary" @click="editor?.open(s)">评定这份配方</button>
-        </div>
-      </details>
     </template>
     <p
       class="first"
-      v-if="
-        (tab === 'menu' && !menu.length) ||
-        (tab === 'sources' && !references.length) ||
-        (tab === 'log' && entries.length && !trials.length)
-      "
+      v-if="(tab === 'menu' && !menu.length) || (tab === 'log' && entries.length && !trials.length)"
     >
       没有符合条件的记录
     </p>
@@ -272,8 +226,7 @@ function discard(entry: Entry) {
   gap: 2px;
 }
 .storage button,
-.trial b,
-.source a {
+.trial b {
   display: inline-flex;
   align-items: center;
   gap: 6px;
@@ -325,8 +278,7 @@ function discard(entry: Entry) {
 .trial b {
   font-size: 18px;
 }
-.trial p,
-.source p {
+.trial p {
   margin-top: 9px;
 }
 .tags,
@@ -394,13 +346,11 @@ summary::-webkit-details-marker {
 details[open] summary svg {
   transform: rotate(180deg);
 }
-.pick,
-.source {
+.pick {
   padding: 15px 0;
   border-bottom: 1px solid var(--line);
 }
-.pick,
-.source summary {
+.pick {
   justify-content: space-between;
 }
 .open {
@@ -412,11 +362,5 @@ details[open] summary svg {
   object-fit: cover;
   object-position: right;
   border-radius: 10px;
-}
-.source .row {
-  margin-top: 12px;
-}
-.source a {
-  min-height: 44px;
 }
 </style>

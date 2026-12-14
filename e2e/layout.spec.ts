@@ -11,7 +11,7 @@ for (const [width, height] of [
     for (const [name, path] of Object.entries({
       home: '/',
       pantry: '/pantry',
-      recipe: '/recipe/peach-oolong?mode=easy',
+      recipe: '/recipe/screwdriver',
     })) {
       await page.goto('./#' + path)
       await expect(
