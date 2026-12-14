@@ -7,13 +7,23 @@ defineProps<{ rows: Recipe[]; mode: Mode; missing?: Map<string, string> }>()
 <template>
   <div class="grid">
     <article v-for="r in rows" :key="r.id" class="card">
-      <RouterLink :to="detail(r.id, mode)" :aria-label="r.name">
+      <RouterLink
+        :to="detail(r.id, mode)"
+        :aria-label="r.name"
+        :aria-description="missing?.get(r.id) ? '还差' + missing.get(r.id) : undefined"
+      >
         <div class="cover"><img :src="picture(r.id)" :alt="r.name" loading="lazy" /></div>
         <h3>{{ r.name }}</h3>
-        <p>{{ shortMix(r[mode]!).join(' · ') }}</p>
-        <b v-if="missing?.get(r.id)">还差{{ missing.get(r.id) }}</b>
+        <b v-if="missing?.get(r.id)" class="needs">还差{{ missing.get(r.id) }}</b>
+        <p v-else>{{ shortMix(r[mode]!).join(' · ') }}</p>
       </RouterLink>
       <SaveButton :recipe="r" />
     </article>
   </div>
 </template>
+<style scoped>
+.needs {
+  display: block;
+  text-wrap: balance;
+}
+</style>

@@ -16,17 +16,25 @@ function edit() {
 }
 
 const results = computed(() => {
-  const ready: Recipe[] = []
-  const almost: Recipe[] = []
+  const groups = new Map<number, Recipe[]>()
   const missing = new Map<string, string>()
   for (const row of match(drinks, state.mode, state.owned)) {
-    if (!row.missing.length) ready.push(row.recipe)
-    else {
-      almost.push(row.recipe)
-      missing.set(row.recipe.id, label(row.missing[0]))
-    }
+    const count = row.missing.length
+    if (!groups.has(count)) groups.set(count, [])
+    groups.get(count)!.push(row.recipe)
+    if (count) missing.set(row.recipe.id, row.missing.map(label).join('、'))
   }
-  return { ready, almost, missing }
+  return { groups, missing }
+})
+function groupTitle(count: number) {
+  if (count === 0) return '现在就能做'
+  if (count === 1) return '只差一种'
+  return '还差 ' + count + ' 种'
+}
+const alternative = computed(() => {
+  const mode = state.mode === 'easy' ? 'pro' : 'easy'
+  const count = match(drinks, mode, state.owned).length
+  return { mode, count, name: mode === 'easy' ? '懒人模式' : '高手模式' } as const
 })
 </script>
 
@@ -34,21 +42,23 @@ const results = computed(() => {
   <HeaderBar />
   <h1 class="page-title">匹配结果</h1>
   <div class="summary row">
-    <strong>已选 {{ state.owned.length }} 种材料</strong>
+    <div class="selection">
+      <strong>已选 {{ state.owned.length }} 种材料</strong>
+      <p v-if="state.owned.length">{{ state.owned.map(label).join('、') }}</p>
+    </div>
     <button @click="edit"><Pencil :size="16" aria-hidden="true" />修改材料</button>
   </div>
   <ModeSwitch v-model="state.mode" />
-  <section v-if="results.ready.length" aria-label="现在就能做">
-    <h2>现在就能做</h2>
-    <DrinkGrid :rows="results.ready" :mode="state.mode" />
+  <section v-for="[count, rows] in results.groups" :key="count" :aria-label="groupTitle(count)">
+    <h2>{{ groupTitle(count) }}</h2>
+    <DrinkGrid :rows="rows" :mode="state.mode" :missing="results.missing" />
   </section>
-  <section v-if="results.almost.length" aria-label="只差一种">
-    <h2>只差一种</h2>
-    <DrinkGrid :rows="results.almost" :mode="state.mode" :missing="results.missing" />
-  </section>
-  <div v-if="!results.ready.length && !results.almost.length" class="empty">
-    {{ state.owned.length ? '暂时没有匹配的配方' : '还没有选择材料' }}
-    <RouterLink class="primary" to="/" @click="resetFilters">看全部</RouterLink>
+  <div v-if="!results.groups.size" class="empty">
+    {{ state.owned.length ? '当前模式没有用到这些材料的配方' : '还没有选择材料' }}
+    <button v-if="alternative.count" class="primary" @click="state.mode = alternative.mode">
+      查看{{ alternative.name }}的 {{ alternative.count }} 款配方
+    </button>
+    <RouterLink v-else class="primary" to="/" @click="resetFilters">看全部</RouterLink>
   </div>
 </template>
 
@@ -57,9 +67,17 @@ const results = computed(() => {
   flex-wrap: wrap;
   gap: 4px;
   margin: 0 0 18px;
-  padding: 4px 14px;
+  padding: 10px 14px;
   background: var(--sage);
   border-radius: 12px;
+}
+.selection {
+  flex: 1;
+  min-width: 0;
+}
+.selection p {
+  font-size: 14px;
+  margin-top: 2px;
 }
 .summary button {
   display: inline-flex;
