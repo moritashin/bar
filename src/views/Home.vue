@@ -6,6 +6,7 @@ import {
   Dices,
   Heart,
   House,
+  NotebookPen,
   Search,
   Shuffle,
   SlidersHorizontal,
@@ -98,6 +99,7 @@ function random() {
     <template v-if="drinks.length">
       <button class="icon" @click="find" aria-label="搜索配方"><Search /></button>
       <button class="desktop-random" @click="random" :disabled="!rows.length"><Dices />随机一杯</button>
+      <RouterLink class="desktop-random" to="/tastings"><NotebookPen />试调本</RouterLink>
       <RouterLink to="/saved" class="icon" aria-label="我的收藏"><Heart /></RouterLink>
     </template>
   </HeaderBar>
@@ -191,6 +193,7 @@ function random() {
       <button aria-current="page" @click="windowToTop"><House fill="currentColor" />首页</button>
       <button @click="random" :disabled="!rows.length"><Dices />随机一杯</button>
       <RouterLink to="/saved"><Heart />收藏</RouterLink>
+      <RouterLink to="/tastings"><NotebookPen />试调本</RouterLink>
     </nav>
   </template>
 </template>

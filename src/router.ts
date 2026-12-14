@@ -14,6 +14,11 @@ export const router = createRouter({
     { path: '/pantry', component: Pantry, meta: { title: '我能调什么' } },
     { path: '/matches', component: Matches, meta: { title: '匹配结果' } },
     { path: '/saved', component: Saved, meta: { title: '我的收藏' } },
+    {
+      path: '/tastings',
+      component: () => import('./views/Tastings.vue'),
+      meta: { title: '我的试调本' },
+    },
     { path: '/:pathMatch(.*)*', redirect: '/' },
   ],
   scrollBehavior(to, from, saved) {

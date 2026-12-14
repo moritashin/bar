@@ -1,7 +1,10 @@
 <script setup lang="ts">
 import { computed, ref, watch } from 'vue'
 import { useRoute, useRouter } from 'vue-router'
-import { Clock, Copy, Minus, Plus, Share, Snowflake } from '@lucide/vue'
+import { Clock, Copy, Minus, Plus, Share, Snowflake, NotebookPen } from '@lucide/vue'
+import TastingEditor from '../components/TastingEditor.vue'
+import { entries, temporary, localWarning } from '../tasting/book'
+import { recipeSample, relatedTo } from '../tasting/options'
 import { art, byId, detail, label, notify, picture, state, sweetness, strength } from '../session'
 import { portion } from '../menu/portion'
 import { missingIds } from '../menu/match'
@@ -25,6 +28,9 @@ const missing = computed(() =>
   state.owned.length && method.value ? missingIds(method.value, state.owned) : [],
 )
 const manual = ref('')
+const editor = ref<InstanceType<typeof TastingEditor>>()
+const latest = computed(() => entries.value.find((e) => e.key === recipe?.id + ':' + mode.value))
+const related = recipe ? relatedTo(recipe.id) : []
 watch(mode, () => {
   manual.value = ''
 })
@@ -69,9 +75,25 @@ async function share() {
         <span class="time"><Clock />{{ method.minutes }} 分钟</span>
       </div>
       <ModeSwitch v-if="recipe.pro" v-model="mode" />
-      <p v-if="!method.tried" class="muted" style="margin-top: 12px">
-        预览配方尚未试调，用量和风味仅供参考。
+      <div class="rate">
+        <button @click="editor?.open(recipeSample(recipe, mode, cups))">
+          <NotebookPen :size="19" />{{ latest ? '再评一次' : '我来试调' }}
+        </button>
+        <span v-if="latest">我的评分 {{ latest.score }}/5</span>
+        <RouterLink to="/tastings">试调本</RouterLink>
+      </div>
+      <p class="muted" v-if="temporary">{{ localWarning }}</p>
+      <p v-if="!method.tried" class="muted">
+        {{ latest ? '已记录你的评定 · 站内配方待复核。' : '预览配方尚未试调，用量和风味仅供参考。' }}
       </p>
+      <RouterLink
+        v-if="related.length"
+        class="compare"
+        :to="{ path: '/tastings', query: { tab: 'sources', related: recipe.id } }"
+      >
+        查看相近配方与出处（{{ related.length }}）→
+      </RouterLink>
+      <TastingEditor ref="editor" />
       <div class="row amounts">
         <h2>所需材料</h2>
         <div class="stepper">
@@ -107,8 +129,7 @@ async function share() {
       <h2>调制步骤</h2>
       <ol>
         <li v-for="(step, i) in method.steps" :key="step">
-          <span>{{ i + 1 }}</span
-          >{{ step }}
+          <span>{{ i + 1 }}</span>{{ step }}
         </li>
       </ol>
       <aside>
@@ -116,10 +137,49 @@ async function share() {
         <p>{{ method.tip }}</p>
         <p class="muted">
           甜度 {{ sweetness[method.sweet] }} · 酒感 {{ strength[method.strength] }} ·
-          {{ method.tried ? '已试调' : '尚未试调' }}
+          {{ method.tried ? '站内已试调' : '站内拟定' }}
         </p>
       </aside>
     </div>
   </div>
   <div class="empty" v-else>没找到这杯酒<RouterLink to="/" class="primary">回首页</RouterLink></div>
 </template>
+<style scoped>
+.rate {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 4px 10px;
+  padding: 3px 13px;
+  background: var(--sage);
+  border-radius: 12px;
+  margin: 14px 0 10px;
+}
+.rate button,
+.rate a,
+.compare {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: 600;
+  min-height: 44px;
+}
+.rate a {
+  margin-left: auto;
+}
+.rate span {
+  color: var(--orange);
+  font-size: 14px;
+}
+.compare {
+  font-size: 14px;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+@media (max-width: 359px) {
+  .rate {
+    font-size: 14px;
+    padding: 2px 8px;
+  }
+}
+</style>
