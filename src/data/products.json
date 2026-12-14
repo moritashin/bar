@@ -1,0 +1,98 @@
+[
+  {
+    "id": "absolut",
+    "ingredient": "vodka",
+    "brand": "绝对伏特加",
+    "title": "绝对伏特加 · 原味",
+    "english": "Absolut Vodka",
+    "hint": "蓝色字标",
+    "keyword": "绝对伏特加 原味 700 mL",
+    "author": "Justus Blümer",
+    "license": "by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Absolut_vodka_bottle.png"
+  },
+  {
+    "id": "citron",
+    "ingredient": "citron",
+    "brand": "绝对伏特加",
+    "title": "绝对伏特加 · 柠檬味",
+    "english": "Absolut Citron",
+    "hint": "黄色瓶标",
+    "keyword": "绝对伏特加 柠檬味 700 mL",
+    "author": "prepperapp",
+    "license": "by-sa/3.0",
+    "source": "https://world.openfoodfacts.org/product/7312040090709"
+  },
+  {
+    "id": "smirnoff",
+    "ingredient": "vodka",
+    "brand": "斯米诺",
+    "title": "斯米诺 · 原味",
+    "english": "Smirnoff No. 21",
+    "hint": "红色瓶标",
+    "keyword": "斯米诺 红牌伏特加 No.21",
+    "author": "Alex P. Kok",
+    "license": "by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Smirnoff_Vodka_bottle_front.jpg"
+  },
+  {
+    "id": "bombay",
+    "ingredient": "gin",
+    "brand": "孟买蓝宝石",
+    "title": "孟买蓝宝石金酒",
+    "english": "Bombay Sapphire",
+    "hint": "蓝色瓶身",
+    "keyword": "孟买蓝宝石 金酒 700 mL",
+    "author": "East View Photography",
+    "license": "by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Bombay_sapphire_bottle.jpg"
+  },
+  {
+    "id": "bacardi",
+    "ingredient": "white-rum",
+    "brand": "百加得",
+    "title": "百加得白朗姆酒",
+    "english": "BACARDÍ Carta Blanca",
+    "hint": "白标蝙蝠图案",
+    "keyword": "百加得 白朗姆酒 Carta Blanca 700 mL",
+    "author": "Indrajit Das",
+    "license": "by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Bacardi_Carta_Blanca_Rum_01.jpg"
+  },
+  {
+    "id": "kaku",
+    "ingredient": "whisky",
+    "brand": "三得利角瓶",
+    "title": "三得利角瓶威士忌",
+    "english": "Suntory Kakubin",
+    "hint": "黄色方瓶",
+    "keyword": "三得利 角瓶威士忌 700 mL",
+    "author": "Kuha455405",
+    "license": "by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Suntory_Kakubin.jpg"
+  },
+  {
+    "id": "cane",
+    "ingredient": "syrup",
+    "brand": "莫林",
+    "title": "甘蔗糖浆",
+    "english": "MONIN Pure Cane",
+    "hint": "基础甜味",
+    "keyword": "莫林 甘蔗糖浆 700 mL",
+    "author": "kiliweb",
+    "license": "by-sa/3.0",
+    "source": "https://world.openfoodfacts.org/product/3052910056384"
+  },
+  {
+    "id": "grenadine",
+    "ingredient": "grenadine",
+    "brand": "莫林",
+    "title": "红石榴糖浆",
+    "english": "MONIN Grenadine",
+    "hint": "红色果味",
+    "keyword": "莫林 红石榴糖浆 700 mL",
+    "author": "kiliweb",
+    "license": "by-sa/3.0",
+    "source": "https://world.openfoodfacts.org/product/3052910056254"
+  }
+]

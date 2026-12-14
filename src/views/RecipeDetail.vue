@@ -21,6 +21,11 @@ import {
 import { portion } from '../menu/portion'
 import { missingIds } from '../menu/match'
 import { displayItem } from '../menu/ingredients'
+import { productForRecipe } from '../menu/products'
+import { usual } from '../menu/preferences'
+import type { Item } from '../menu/model'
+import ProductPhoto from '../components/ProductPhoto.vue'
+import ProductSheet from '../components/ProductSheet.vue'
 import HeaderBar from '../components/HeaderBar.vue'
 
 import SaveButton from '../components/SaveButton.vue'
@@ -33,6 +38,10 @@ const method = computed(() => recipe && portion(recipe, cups.value))
 const missing = computed(() => (recipe && state.owned.length ? missingIds(recipe, state.owned) : []))
 const manual = ref('')
 const editor = ref<InstanceType<typeof TastingEditor>>()
+const shopping = ref<InstanceType<typeof ProductSheet>>()
+function example(item: Item) {
+  return item.product ? productForRecipe(item.id, item.product) : usual(item.id)
+}
 const latest = computed(() => entries.value.find((e) => e.key === recipe?.id + ':ref'))
 async function share() {
   if (!recipe) return
@@ -107,13 +116,23 @@ async function share() {
       <p class="missing" v-if="missing.length">还差{{ missing.map(label).join('、') }}</p>
       <ul>
         <li v-for="item in method.items" :key="item.id" class="ingredient">
-          <img :src="art(groupArt(materials.get(item.id)?.group ?? ''))" alt="" />
-          <span>{{ displayItem(item) }}</span><small v-if="item.optional || item.extra">{{
-            item.extra ?? '可选'
-          }}</small>
+          <button
+            class="buy"
+            :aria-label="'查看商品：' + displayItem(item)"
+            @click="shopping?.open(item.id, example(item), true, item.product)"
+          >
+            <ProductPhoto v-if="example(item)" :product="example(item)!" />
+            <img v-else :src="art(groupArt(materials.get(item.id)?.group ?? ''))" alt="" />
+            <span
+              ><span>{{ displayItem(item) }}</span
+              ><small>{{ missing.includes(item.id) ? '还缺 · ' : '' }}购买参考 ›</small></span
+            >
+          </button>
+          <small v-if="item.optional || item.extra">{{ item.extra ?? '可选' }}</small>
           <b>{{ item.quantity }}</b>
         </li>
       </ul>
+      <ProductSheet ref="shopping" />
       <p class="tools"><Snowflake />另备{{ recipe.tools.join('、') }}</p>
       <h2>调制步骤</h2>
       <ol>
@@ -138,6 +157,27 @@ async function share() {
   </div>
 </template>
 <style scoped>
+.buy {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-align: left;
+  flex: 1;
+  min-width: 0;
+  padding: 6px 0;
+  font: inherit;
+}
+.buy .bottle,
+.buy img {
+  width: 44px;
+  height: 55px;
+  flex: none;
+}
+.buy small {
+  display: block;
+  color: var(--orange);
+  font: 400 12px/1.6 system-ui;
+}
 .rate {
   display: flex;
   align-items: center;

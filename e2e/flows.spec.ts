@@ -49,11 +49,11 @@ test('材料检索、原方链接、返回修改和清空', async ({ page }) => 
   await page.goto('./#/pantry')
   const click = (name: string) => page.getByRole('button', { name, exact: true }).click()
   await click('伏特加')
+  await click('不限品牌，按原味选')
   await page.getByRole('searchbox').fill('橙汁')
   await click('橙汁')
-  await click('清除搜索')
   await click('可乐')
-  await click('查看匹配结果')
+  await page.getByRole('link', { name: /查看 \d+ 款搭配/ }).click()
   await page.getByRole('link', { name: '螺丝起子' }).click()
   await expect(page.locator('.missing')).toHaveCount(0)
   await expect(page.getByRole('link', { name: /Sara7988/ })).toBeVisible()
@@ -62,7 +62,7 @@ test('材料检索、原方链接、返回修改和清空', async ({ page }) => 
   await click('修改材料')
   await click('清空')
   await expect(page.getByText('已选 0 种')).toBeVisible()
-  await expect(page.getByRole('link', { name: '浏览全部酒单' })).toBeVisible()
+  await expect(page.getByRole('link', { name: '浏览全部 50 款' })).toBeVisible()
 })
 
 test('存储异常仍能收藏与取消，失效地址可回首页', async ({ page }) => {

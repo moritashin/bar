@@ -7,6 +7,7 @@ import ModeSwitch from '../components/ModeSwitch.vue'
 import DrinkGrid from '../components/DrinkGrid.vue'
 import { drinks, label, resetFilters, state } from '../session'
 import { match } from '../menu/match'
+import { selectedName } from '../menu/preferences'
 import type { Recipe } from '../menu/model'
 
 const router = useRouter()
@@ -43,7 +44,7 @@ const alternative = computed(() => match(drinks, 'all', state.owned).length)
   <div class="summary row">
     <div class="selection">
       <strong>已选 {{ state.owned.length }} 种材料</strong>
-      <p v-if="state.owned.length">{{ state.owned.map(label).join('、') }}</p>
+      <p v-if="state.owned.length">{{ state.owned.map(selectedName).join('、') }}</p>
     </div>
     <button @click="edit"><Pencil :size="16" aria-hidden="true" />修改材料</button>
   </div>

@@ -8,9 +8,13 @@ function compare(recipe: Recipe, owned: string[]) {
   for (const item of recipe.items) {
     if (item.optional || item.extra) continue
     const candidates = accepts(item)
-    // 原方指定的子类可满足通用品类，反过来只推荐，不能判定齐料。
+    // 子类可用于通用品类，但柠檬味伏特加不能代替原味。
     if (
-      owned.some((id) => candidates.includes(id) || candidates.includes(materials.get(id)?.parent ?? ''))
+      owned.some(
+        (id) =>
+          candidates.includes(id) ||
+          (id !== 'citron' && candidates.includes(materials.get(id)?.parent ?? '')),
+      )
     ) {
       hits++
     } else {

@@ -22,6 +22,7 @@ const availableSaved = (ids: string[]) => ids.filter((id) => byId.has(id))
 export const state = reactive({
   mode: 'all' as Mode,
   owned: [] as string[],
+  bottles: {} as Record<string,string>,
   tag: '全部',
   query: '',
   sweet: -1,
